@@ -1,213 +1,197 @@
 {
-  "status": "published",
+  "status": "pending",
   "telegram_offset": 527771937,
   "draft": {
-    "titular_portada": "Sorpresa en Aguascalientes: Gala y Bergamini campeones",
+    "titular_portada": "Acapulco: sorpresas y semis del último Major",
     "noticias": [
       {
         "categoria": "Torneos",
-        "titulo": "Gala y Bergamini y Osoro y Jensen, campeones en Aguascalientes",
-        "resumen": "El último FIP Platinum de 2026 coronó a Gala/Bergamini en chicos y a Osoro/Jensen, que remontaron un 1-6 inicial, en chicas. Ambas parejas sumaron 300 puntos en la FIP Race.",
-        "fecha": "2026-11-22",
-        "fuente": "https://www.padelfip.com/es/2026/11/aguascalientes-gala-bergamini-y-osoro-jensen-conquistan-los-titulos-y-los-300-puntos-de-la-fip-race-en-acapulco-la-hora-de-la-verdad/",
+        "titulo": "Acapulco: Coello/Tapia y Triay/Brea, a semifinales del Major",
+        "resumen": "En cuartos del México Major, Coello y Tapia arrollaron a Valenzuela y Gil en 57 minutos y Triay y Brea remontaron a Caldera y Goenaga. La final se jugaba en la madrugada del lunes.",
+        "fecha": "2026-11-27",
+        "fuente": "https://www.padelfip.com/es/2026/11/dia5-alfonso-celebra-su-clasificacion-para-las-finals-libaak-sigue-sonando-salazar-y-virseda-tambien-consiguen-su-billete-a-barcelona/",
+        "imagen": {
+          "tipo": "persona",
+          "personas": [
+            "Agustín Tapia",
+            "Arturo Coello"
+          ]
+        },
         "formato": "resultado",
-        "entradilla": "4.º título del Cupra FIP Tour de 2026 para David Gala",
+        "entradilla": "Cuartos del México Major: los números 1 siguen en pie",
         "resultados": [
           {
-            "ronda": "Final masculina",
-            "ganadores": "Gala / Bergamini",
-            "perdedores": "Goñi / Alonso",
+            "ronda": "Cuartos masculinos",
+            "ganadores": "Coello / Tapia",
+            "perdedores": "Valenzuela / Gil",
             "marcador": "6-4 6-2"
           },
           {
-            "ronda": "Final femenina",
-            "ganadores": "Osoro / Jensen",
-            "perdedores": "Castelló / Rodríguez",
-            "marcador": "1-6 7-5 7-5"
+            "ronda": "Cuartos femeninos",
+            "ganadores": "Triay / Brea",
+            "perdedores": "Caldera / Goenaga",
+            "marcador": "6-2 4-6 7-5"
           }
         ],
-        "imagen": {
-          "tipo": "persona",
-          "personas": [
-            "David Gala",
-            "Lucas Bergamini"
-          ]
-        },
-        "recortes": [],
-        "credito": "",
-        "imagen_estado": "solo texto"
+        "recortes": [
+          "posts/2026-11-29_20261130-081454/recortes/n01_0.png",
+          "posts/2026-11-29_20261130-081454/recortes/n01_1.png"
+        ],
+        "credito": "Foto: Daniel Luque Jiménez (CC BY-SA 4.0, Wikimedia) / Foto: Hombrey (CC0, Wikimedia)",
+        "imagen_estado": "recorte"
       },
       {
         "categoria": "Torneos",
-        "titulo": "México Major: sin Galán y Chingotto, Coello y Tapia van a por todo",
-        "resumen": "El último Major del año arranca el 23 de noviembre en Acapulco. Coello y Tapia buscan su título 14 de 2026 para igualar su marca de 2024, y Triay y Brea pueden cerrar el número 1 femenino.",
-        "fecha": "2026-11-22",
-        "fuente": "https://padelstar.es/noticias-padel/mexico-major-2026-galan-chingotto-baja-coello-tapia-record/",
-        "formato": "lista",
-        "entradilla": "Cabezas de serie del Major de Acapulco (23-29 de noviembre)",
-        "grupos": [
-          {
-            "titulo": "Masculino",
-            "elementos": [
-              "Coello / Tapia (1)",
-              "Lebrón / Augsburger (2)"
-            ]
-          },
-          {
-            "titulo": "Femenino",
-            "elementos": [
-              "Triay / Brea (1)"
-            ]
-          }
-        ],
+        "titulo": "Bombazo en Acapulco: Lebrón y Augsburger caen ante Jofre y Esbrí",
+        "resumen": "Íñigo Jofre y Juanlu Esbrí eliminaron a Juan Lebrón y Leo Augsburger en cuartos del México Major y firmaron una de las grandes sorpresas del torneo.",
+        "fecha": "2026-11-27",
+        "fuente": "https://www.publimetro.com.mx/deportes/2026/11/28/bombazo-en-acapulco-lebron-y-augsburger-caen-asi-se-jugaran-las-semifinales-del-premier-padel-2026/",
         "imagen": {
-          "tipo": "persona",
-          "personas": [
-            "Arturo Coello",
-            "Agustín Tapia"
-          ]
+          "tipo": "ninguna"
         },
-        "recortes": [],
-        "credito": "Foto: padelstar.es",
-        "fondo": "posts/2026-11-22_20261123-081256/fondos/n02.jpg",
-        "imagen_estado": "foto de fondo"
-      },
-      {
-        "categoria": "Otros",
-        "titulo": "Galán, baja en el México Major por su lesión en la mano",
-        "resumen": "Ale Galán anunció el 21 de noviembre que no jugará en Acapulco. Chingotto también se pierde el último Major del año y Lebrón y Augsburger pasan a ser segundos cabezas de serie.",
-        "fecha": "2026-11-21",
-        "fuente": "https://padel-magazine.es/Gal%C3%A1n-se-retira-del-Major-de-M%C3%A9xico--Chingotto-tambi%C3%A9n-se-pierde-el-%C3%BAltimo-major-de-la-temporada./",
         "formato": "texto",
-        "imagen": {
-          "tipo": "persona",
-          "personas": [
-            "Alejandro Galán",
-            "Federico Chingotto"
-          ]
-        },
         "recortes": [],
-        "credito": "Foto: padel-magazine.es",
-        "fondo": "posts/2026-11-22_20261123-081256/fondos/n03.jpg",
+        "credito": "Foto: publimetro.com.mx",
+        "fondo": "posts/2026-11-29_20261130-081454/fondos/n02.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
         "categoria": "Ranking",
-        "titulo": "Jensen ya tiene billete para las Finals de Barcelona",
-        "resumen": "Tras ganar en Aguascalientes junto a Osoro, Claudia Jensen tiene asegurada su presencia en la cita del Palau Sant Jordi, que cierra la temporada en diciembre.",
-        "fecha": "2026-11-22",
-        "fuente": "https://www.elneverazo.com/david-gala-y-lucas-bergamini-y-aranza-osoro-y-claudia-jensen-conquistan-el-fip-platinum-aguascalientes/",
-        "formato": "texto",
+        "titulo": "Triay y Brea se juegan el número 1 de fin de año en semifinales",
+        "resumen": "Gemma Triay y Delfi Brea se medían a Calvo y Fernández, campeonas en Dubái P1, a una victoria de asegurar el nº 1 de la temporada, según la prensa mexicana.",
+        "fecha": "2026-11-28",
+        "fuente": "https://www.eluniversal.com.mx/deportes/asi-se-jugaran-las-semifinales-del-mexico-major-premier-padel-sorpresiva-jornada-en-acapulco/",
         "imagen": {
-          "tipo": "persona",
-          "personas": [
-            "Claudia Jensen"
-          ]
+          "tipo": "ninguna"
         },
+        "formato": "texto",
         "recortes": [],
-        "credito": "",
-        "imagen_estado": "solo texto"
+        "credito": "Foto: eluniversal.com.mx",
+        "fondo": "posts/2026-11-29_20261130-081454/fondos/n03.jpg",
+        "imagen_estado": "foto de fondo"
       },
       {
         "categoria": "Torneos",
-        "titulo": "Ghana estrena el FIP Tour con el Bronze S2 de Accra",
-        "resumen": "Primer torneo FIP de la historia en Ghana, disputado en el S2 Sport Club de Spintex. Dos parejas españolas se llevaron los títulos masculino y femenino.",
-        "fecha": "2026-11-22",
-        "fuente": "https://www.myjoyonline.com/fip-bronze-s2-accra-ghana-takes-major-step-in-padel-development-with-historic-tournament/",
-        "formato": "resultado",
-        "entradilla": "Debut del Cupra FIP Tour en Ghana",
-        "resultados": [
+        "titulo": "Bautista y Bergamini, primeras semis de Major para Jairo",
+        "resumen": "Jairo Bautista y Lucas Bergamini, cabezas de serie 11, jugaban por primera vez para Bautista unas semifinales de Major, ante Coello y Tapia, tras eliminar a Navarro y Di Nenno.",
+        "fecha": "2026-11-28",
+        "fuente": "https://www.eluniversal.com.mx/deportes/asi-se-jugaran-las-semifinales-del-mexico-major-premier-padel-sorpresiva-jornada-en-acapulco/",
+        "imagen": {
+          "tipo": "ninguna"
+        },
+        "formato": "texto",
+        "recortes": [],
+        "credito": "Foto: eluniversal.com.mx",
+        "fondo": "posts/2026-11-29_20261130-081454/fondos/n04.jpg",
+        "imagen_estado": "foto de fondo"
+      },
+      {
+        "categoria": "Otros",
+        "titulo": "Acapulco reparte billetes para las Premier Padel Finals",
+        "resumen": "El México Major fue cerrando plazas para las Finals de Barcelona. Ya hay clasificados en ambos cuadros y quedan cupos por decidir.",
+        "fecha": "2026-11-27",
+        "fuente": "https://www.padelfip.com/2026/11/day5-alfonso-celebrates-qualification-for-the-finals-libaak-keeps-dreaming-salazar-and-virseda-also-book-their-tickets-to-barcelona/",
+        "imagen": {
+          "tipo": "ninguna"
+        },
+        "formato": "lista",
+        "entradilla": "Nuevos clasificados para Barcelona tras los cuartos y octavos",
+        "grupos": [
           {
-            "ronda": "Final masculina",
-            "ganadores": "Ronco / Figuerola",
-            "perdedores": "Wakim / Alami",
-            "marcador": "6-4 6-1"
+            "titulo": "Ellos",
+            "elementos": [
+              "Jon Sanz",
+              "Paquito Navarro",
+              "Martín Di Nenno",
+              "Fran Guerrero",
+              "Gonza Alfonso"
+            ]
           },
           {
-            "ronda": "Final femenina",
-            "ganadores": "Sánchez Vera / Ntanou",
-            "perdedores": "Sireix / De Vocht",
-            "marcador": "6-3 6-4"
+            "titulo": "Ellas",
+            "elementos": [
+              "Marina Guinart",
+              "Ale Alonso",
+              "Ale Salazar",
+              "Vero Virseda"
+            ]
           }
         ],
+        "recortes": [],
+        "imagen_estado": "solo texto"
+      },
+      {
+        "categoria": "Torneos",
+        "titulo": "Calvo y Fernández arrollan a Ortega y Araújo y van a semifinales",
+        "resumen": "Martina Calvo y Claudia Fernández, campeonas en Dubái P1, ganaron 6-2 y 6-1 a Marta Ortega y Sofía Araújo en cuartos y se cruzaron con Triay y Brea.",
+        "fecha": "2026-11-27",
+        "fuente": "https://www.publimetro.com.mx/deportes/2026/11/28/bombazo-en-acapulco-lebron-y-augsburger-caen-asi-se-jugaran-las-semifinales-del-premier-padel-2026/",
         "imagen": {
           "tipo": "ninguna"
         },
+        "formato": "texto",
         "recortes": [],
-        "credito": "Foto: myjoyonline.com",
-        "fondo": "posts/2026-11-22_20261123-081256/fondos/n05.jpg",
+        "credito": "Foto: publimetro.com.mx",
+        "fondo": "posts/2026-11-29_20261130-081454/fondos/n06.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
         "categoria": "Torneos",
-        "titulo": "Peinado y Meléndez Amaya ganan el FIP Silver de Nápoles",
-        "resumen": "La pareja española se impuso en la final masculina del FIP Silver by MCV, con 20.000 euros en premios, dentro de la feria Padelness & Sport en la Mostra d'Oltremare.",
-        "fecha": "2026-11-22",
-        "fuente": "https://www.napolitoday.it/sport/padelness-sport-terza-edizione-mostra-oltremare.html",
+        "titulo": "Pérez y Santos, campeonas del FIP Silver de Hong Kong",
+        "resumen": "Lucia Pérez y Clarinha Santos ganaron el FIP Silver Go Park Hong Kong tras remontar en la final a Gibson y Hemmes. Es su tercer título juntas en 2026.",
+        "fecha": "2026-11-23",
+        "fuente": "https://www.padelfip.com/2026/11/perez-and-santos-crowned-champions-in-hong-kong-third-title-together-of-the-year/",
+        "imagen": {
+          "tipo": "ninguna"
+        },
         "formato": "resultado",
-        "entradilla": "FIP Silver con unos 150 jugadores de todo el mundo",
+        "entradilla": "Primer FIP Silver de la carrera de Clarinha Santos",
         "resultados": [
           {
-            "ronda": "Final masculina",
-            "ganadores": "Peinado / Meléndez Amaya",
-            "perdedores": "Axelsson / Ortega",
-            "marcador": "7-6 6-4"
+            "ronda": "Final femenina",
+            "ganadores": "Pérez / Santos",
+            "perdedores": "Gibson / Hemmes",
+            "marcador": "1-6 7-6 6-3"
           }
         ],
-        "imagen": {
-          "tipo": "ninguna"
-        },
-        "recortes": [],
-        "credito": "Foto: napolitoday.it",
-        "fondo": "posts/2026-11-22_20261123-081256/fondos/n06.jpg",
-        "imagen_estado": "foto de fondo"
-      },
-      {
-        "categoria": "Otros",
-        "titulo": "Bullpadel y la Federación Madrileña amplían su acuerdo a 2028",
-        "resumen": "La FMP y Bullpadel extienden su colaboración para las temporadas 2027 y 2028, tras 16 años juntas. La marca seguirá como patrocinador principal de los circuitos de Menores, Absoluto y Veteranos.",
-        "fecha": "2026-11-19",
-        "fuente": "https://www.padelspain.net/padel-amateur/836059/la-federacion-madrilena-renueva-uno-de-sus-principales-patrocinios/",
-        "formato": "texto",
-        "imagen": {
-          "tipo": "ninguna"
-        },
         "recortes": [],
         "imagen_estado": "solo texto"
       },
       {
         "categoria": "Otros",
-        "titulo": "Mérida acoge el Master Final de menores con 10 títulos en juego",
-        "resumen": "Del 20 al 22 de noviembre, el C.D. Padelmérida celebra por tercer año el cierre de la temporada de formación de la Federación Española, con las ocho mejores parejas de cada categoría.",
-        "fecha": "2026-11-20",
-        "fuente": "https://www.padelspain.net/padel-amateur/836069/la-fiesta-de-los-menores-se-prepara-para-recibir-su-particular-master-final/",
-        "formato": "texto",
+        "titulo": "Ya está disponible la FIP Race Live rumbo a las Finals de Barcelona",
+        "resumen": "La FIP puso en marcha su herramienta FIP Race Live para seguir en directo la carrera por las plazas de las Premier Padel Finals de Barcelona.",
+        "fecha": "2026-11-24",
+        "fuente": "https://www.padelfip.com/es/categoria/premier-padel/",
         "imagen": {
           "tipo": "ninguna"
         },
+        "formato": "texto",
         "recortes": [],
         "imagen_estado": "solo texto"
       }
     ],
-    "caption_instagram": "🎾 Lunes de Pádel: la semana en 8 noticias\n\n🏆 Gala y Bergamini dan la sorpresa en el FIP Platinum de Aguascalientes (6-4 6-2 a Goñi y Alonso) y Osoro y Jensen remontan en la final femenina (1-6 7-5 7-5).\n🇲🇽 México Major: arranca en Acapulco con Coello y Tapia a por su título 14 del año y Triay y Brea con el número 1 femenino en juego.\n🤕 Ale Galán, baja en México por su lesión en la mano. Chingotto tampoco juega.\n🎫 Claudia Jensen ya tiene billete para las Finals de Barcelona.\n🇬🇭 Ghana estrena el FIP Tour: Ronco/Figuerola y Sánchez Vera/Ntanou, campeones del Bronze de Accra.\n🇮🇹 Peinado y Meléndez Amaya ganan el FIP Silver de Nápoles (7-6 6-4).\n🤝 Bullpadel y la Federación Madrileña amplían su acuerdo hasta 2028.\n🧒 Mérida acoge el Master Final de menores con 10 títulos en juego.\n\n¿Quién se lleva el último Major del año? Cuéntanoslo en comentarios 👇",
-    "caption_tiktok": "🎾 Resumen semanal del pádel: Gala y Bergamini dan la campanada en Aguascalientes y Osoro/Jensen remontan en chicas. Galán se pierde el México Major por lesión, Coello y Tapia van a por el récord y Ghana estrena el FIP Tour. ¿Quién gana en Acapulco? 👇",
-    "titulo_tiktok": "Campanada en Aguascalientes y Galán se cae del Major",
+    "caption_instagram": "🎾 ¡Lunes de Pádel! Semana de Major en Acapulco, con sorpresas y la carrera a Barcelona al rojo vivo.\n\n🏆 Cuartos del México Major: Coello/Tapia ganaron 6-4 6-2 a Valenzuela/Gil y Triay/Brea remontaron a Caldera/Goenaga (6-2 4-6 7-5).\n💥 Bombazo: Lebrón y Augsburger caen ante Jofre y Esbrí.\n🥇 Triay y Brea se jugaban el nº 1 de fin de año en semifinales ante Calvo/Fernández.\n🆕 Bautista y Bergamini, a semis de un Major (la primera de Jairo) ante Coello y Tapia.\n🎟️ Acapulco reparte billetes para las Finals: Sanz, Navarro, Di Nenno, Guerrero y Alfonso; Guinart, Alonso, Salazar y Virseda.\n🔥 Calvo y Fernández arrollan a Ortega y Araújo (6-2 6-1).\n🇭🇰 Pérez y Santos, campeonas del FIP Silver de Hong Kong (1-6 7-6 6-3 a Gibson/Hemmes).\n📊 La FIP Race Live ya está disponible rumbo a Barcelona.\n\n⚠️ La final de Acapulco se jugaba en la madrugada del lunes: a falta de confirmar campeones.\n\n¿Quién crees que se llevó el último Major del año? 👇",
+    "caption_tiktok": "🎾 Resumen de la semana: ¡Major de Acapulco! 💥 Lebrón y Augsburger caen ante Jofre y Esbrí. 🏆 Coello/Tapia y Triay/Brea, a semis. 🥇 Triay y Brea se jugaban el nº 1 del año. 🎟️ Se cierran plazas para las Finals de Barcelona. 🇭🇰 Pérez y Santos ganan el FIP Silver de Hong Kong. La final llegaba en la madrugada del lunes. ¿Quién ganó para ti? 👇",
+    "titulo_tiktok": "Sorpresas en Acapulco y carrera a las Finals de Barcelona",
     "hashtags": [
       "#padel",
-      "#padelnews",
       "#premierpadel",
+      "#padelnews",
+      "#mexicomajor",
+      "#acapulco",
+      "#coellotapia",
+      "#triaybrea",
       "#fiptour",
       "#lunesdepadel",
-      "#mexicomajor",
-      "#coelloytapia",
-      "#alegalan",
-      "#padelespaña",
-      "#noticiaspadel"
+      "#padelfinals",
+      "#barcelona",
+      "#padelespaña"
     ],
-    "semana": "16–22 nov 2026",
-    "desde": "2026-11-16",
-    "hasta": "2026-11-22",
-    "folder": "2026-11-22_20261123-081256",
+    "semana": "23–29 nov 2026",
+    "desde": "2026-11-23",
+    "hasta": "2026-11-29",
+    "folder": "2026-11-29_20261130-081454",
     "images": [
       "slide_01.jpg",
       "slide_02.jpg",
@@ -219,9 +203,6 @@
       "slide_08.jpg",
       "slide_09.jpg",
       "slide_10.jpg"
-    ],
-    "published": [
-      "instagram"
     ]
   }
 }
