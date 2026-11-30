@@ -1,6 +1,6 @@
 {
-  "status": "pending",
-  "telegram_offset": 527771937,
+  "status": "published",
+  "telegram_offset": 527771938,
   "draft": {
     "titular_portada": "Acapulco: sorpresas y semis del último Major",
     "noticias": [
@@ -203,6 +203,9 @@
       "slide_08.jpg",
       "slide_09.jpg",
       "slide_10.jpg"
+    ],
+    "published": [
+      "instagram"
     ]
   }
 }
