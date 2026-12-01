@@ -86,8 +86,9 @@ def send_draft(data: dict, images: list[Path]) -> None:
     )
     send_text(
         "🔎 Revisa cada noticia y su foto:\n\n" + fuentes + "\n\n"
-        "Responde con:\n"
-        "/publicar → se publica en Instagram y TikTok\n"
+        "⏰ Los lunes se publica solo en Instagram a las 12:00 (hora de España). No tienes que hacer nada.\n\n"
+        "Si quieres retocarlo antes de esa hora:\n"
+        "/publicar → lo publico ya, sin esperar a las 12:00\n"
         "/foto 3 → envía una foto con este texto como pie y la pongo (recortada) en la diapositiva 3. Puedes añadir el crédito: /foto 3 Foto: @bullpadel\n"
         "/sinfoto 3 → quito la foto de la diapositiva 3\n"
         "/fondo 3 → si el recorte de la diapositiva 3 queda mal, pongo la foto entera a sangre arriba\n"
@@ -95,5 +96,5 @@ def send_draft(data: dict, images: list[Path]) -> None:
         "/quitar 5 → quito la noticia de la diapositiva 5\n"
         "/textos → vuelvo a escribir la portada, los textos de Instagram y TikTok y los hashtags\n"
         "/rehacer <qué cambiar> → Claude vuelve a buscar y redactar (ej: /rehacer quita la noticia de la pala y añade el FIP de Egipto). Ojo: se pierden las fotos que hayas puesto tú\n"
-        "/cancelar → esta semana no se publica"
+        "/cancelar → esta semana no se publica (ni siquiera a las 12:00)"
     )
