@@ -98,3 +98,17 @@ def send_draft(data: dict, images: list[Path]) -> None:
         "/rehacer <qué cambiar> → Claude vuelve a buscar y redactar (ej: /rehacer quita la noticia de la pala y añade el FIP de Egipto). Ojo: se pierden las fotos que hayas puesto tú\n"
         "/cancelar → esta semana no se publica (ni siquiera a las 12:00)"
     )
+
+
+def send_tiktok_pack(draft: dict, images: list[Path]) -> None:
+    """Todo listo para subir el carrusel a TikTok a mano: imágenes, título y descripción por separado."""
+    hashtags = " ".join(draft.get("hashtags", []))
+    titulo = draft.get("titulo_tiktok") or f"Lunes de Pádel · {draft.get('semana', '')}"
+    descripcion = draft.get("caption_tiktok") or draft.get("caption_instagram", "")[:900]
+    send_text(
+        "🎵 Listo para TikTok. Guarda las imágenes en orden, súbelas como carrusel de fotos "
+        "y copia el título y la descripción de los dos mensajes siguientes (mantén pulsado → Copiar)."
+    )
+    send_album(images)
+    send_text(titulo)
+    send_text(f"{descripcion}\n\n{hashtags}".strip())

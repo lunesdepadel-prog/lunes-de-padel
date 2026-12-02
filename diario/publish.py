@@ -41,10 +41,18 @@ def publish() -> None:
             results.append(f"❌ TikTok falló: {exc}")
 
     ok = all(r.startswith("✅") for r in results)
+    instagram_nuevo = "instagram" in done and "instagram" not in draft.get("published", [])
     draft["published"] = sorted(done)
     st["status"] = "published" if ok else "pending"
     state.save(st)
-    resumen = "\n".join(results)
+    resumen = "\n".join(results) or "Este borrador ya estaba publicado en todas las redes activas."
     if not ok:
         resumen += "\n\nEl borrador sigue pendiente. Cuando lo arregles, vuelve a enviar /publicar; solo se reintentará la red que falló."
     telegram.send_text(resumen)
+
+    # TikTok no permite publicar solo desde una cuenta como esta: se deja todo listo para subirlo a mano
+    if instagram_nuevo and not config.PUBLISH_TIKTOK:
+        try:
+            telegram.send_tiktok_pack(draft, [config.POSTS_DIR / draft["folder"] / name for name in draft["images"]])
+        except Exception as exc:  # noqa: BLE001
+            print(f"⚠️ No se pudo enviar el paquete de TikTok: {exc}")
