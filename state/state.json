@@ -1,197 +1,231 @@
 {
-  "status": "published",
+  "status": "pending",
   "telegram_offset": 527771938,
   "draft": {
-    "titular_portada": "Acapulco: sorpresas y semis del último Major",
+    "titular_portada": "Coello-Tapia hacen historia: 4 Majors en un año",
     "noticias": [
       {
         "categoria": "Torneos",
-        "titulo": "Acapulco: Coello/Tapia y Triay/Brea, a semifinales del Major",
-        "resumen": "En cuartos del México Major, Coello y Tapia arrollaron a Valenzuela y Gil en 57 minutos y Triay y Brea remontaron a Caldera y Goenaga. La final se jugaba en la madrugada del lunes.",
-        "fecha": "2026-11-27",
-        "fuente": "https://www.padelfip.com/es/2026/11/dia5-alfonso-celebra-su-clasificacion-para-las-finals-libaak-sigue-sonando-salazar-y-virseda-tambien-consiguen-su-billete-a-barcelona/",
+        "titulo": "Coello y Tapia ganan los 4 Majors; Bea y Paula, el primero juntas",
+        "resumen": "El Mexico Major, aplazado por la lluvia, se resolvió el lunes 30. Coello y Tapia superaron a Jofre y Esbrí y son la primera pareja con los cuatro Majors del año. González y Josemaría ganaron su primer Major juntas.",
+        "fecha": "2026-11-30",
+        "fuente": "https://premierpadel.com/en/news/coello-tapia-logran-el-pleno-de-majors-y-gonzlez-josemara-rompen-su-sequa-de-ttulos-en-acapulco",
+        "formato": "resultado",
+        "entradilla": "Coello y Tapia, primeros en ganar los 4 Majors en una temporada. 14.º título del año",
+        "resultados": [
+          {
+            "ronda": "Final masculina",
+            "ganadores": "Coello / Tapia",
+            "perdedores": "Jofre / Esbrí",
+            "marcador": "6-2 4-6 6-3"
+          },
+          {
+            "ronda": "Final femenina",
+            "ganadores": "González / Josemaría",
+            "perdedores": "Calvo / Fernández",
+            "marcador": "6-4 6-3"
+          }
+        ],
         "imagen": {
           "tipo": "persona",
           "personas": [
-            "Agustín Tapia",
-            "Arturo Coello"
+            "Arturo Coello",
+            "Agustín Tapia"
           ]
         },
+        "recortes": [],
+        "credito": "Foto: premierpadel.com",
+        "fondo": "posts/2026-12-06_20261207-120323/fondos/n01.jpg",
+        "imagen_estado": "foto de fondo"
+      },
+      {
+        "categoria": "Torneos",
+        "titulo": "Sánchez Blasco-Mouriño y Eugenio-Velasco reinan en las CUPRA FIP Finals",
+        "resumen": "En Tarragona, Sánchez Blasco revalida título con Mouriño ante Esbrí y Bergamini. Raquel Eugenio, de 18 años, es la campeona más joven de la historia del torneo junto a Jimena Velasco, que ganaron a las cabezas de serie 1.",
+        "fecha": "2026-12-06",
+        "fuente": "https://www.padelfip.com/2026/12/sanchez-blasco-champion-for-the-second-year-in-a-row-triumphs-with-mourino-eugenio-and-velasco-end-2026-on-the-throne-in-tarragona/",
         "formato": "resultado",
-        "entradilla": "Cuartos del México Major: los números 1 siguen en pie",
+        "entradilla": "Eugenio, 18 años, la campeona más joven de las CUPRA FIP Finals",
         "resultados": [
           {
-            "ronda": "Cuartos masculinos",
-            "ganadores": "Coello / Tapia",
-            "perdedores": "Valenzuela / Gil",
-            "marcador": "6-4 6-2"
+            "ronda": "Final masculina",
+            "ganadores": "Sánchez Blasco / Mouriño",
+            "perdedores": "Esbrí / Bergamini",
+            "marcador": "6-1 6-2"
           },
           {
-            "ronda": "Cuartos femeninos",
-            "ganadores": "Triay / Brea",
+            "ronda": "Final femenina",
+            "ganadores": "Eugenio / Velasco",
             "perdedores": "Caldera / Goenaga",
-            "marcador": "6-2 4-6 7-5"
+            "marcador": "6-3 6-2"
           }
         ],
-        "recortes": [
-          "posts/2026-11-29_20261130-081454/recortes/n01_0.png",
-          "posts/2026-11-29_20261130-081454/recortes/n01_1.png"
+        "imagen": {
+          "tipo": "ninguna"
+        },
+        "recortes": [],
+        "imagen_estado": "solo texto"
+      },
+      {
+        "categoria": "Torneos",
+        "titulo": "Lebrón y Augsburger ganan el premio más alto de la historia del pádel",
+        "resumen": "Juan Lebrón y Leo Augsburger remontaron a Chingotto y Stupaczuk en el Master Final de la RCC Padel League, en Ekaterimburgo (Rusia). Se llevaron 150.000 € y dos Porsche; los finalistas cobraron 100.000 €.",
+        "fecha": "2026-12-06",
+        "fuente": "https://www.padeladdict.com/lebron-augsburger-campeones-rcc-padel-league-150000-euros/",
+        "formato": "resultado",
+        "entradilla": "150.000 € para los campeones: el mayor premio en un torneo de pádel",
+        "resultados": [
+          {
+            "ronda": "Final Master RCC Padel League",
+            "ganadores": "Lebrón / Augsburger",
+            "perdedores": "Chingotto / Stupaczuk",
+            "marcador": "3-6 6-1 7-5"
+          }
         ],
-        "credito": "Foto: Daniel Luque Jiménez (CC BY-SA 4.0, Wikimedia) / Foto: Hombrey (CC0, Wikimedia)",
+        "imagen": {
+          "tipo": "persona",
+          "personas": [
+            "Juan Lebrón",
+            "Leandro Augsburger"
+          ]
+        },
+        "recortes": [
+          "posts/2026-12-06_20261207-120323/recortes/n03_0.png"
+        ],
+        "credito": "Foto: padeladdict.com",
         "imagen_estado": "recorte"
       },
       {
+        "categoria": "Selecciones",
+        "titulo": "Paquito Navarro se despide de la selección española tras 18 años",
+        "resumen": "El jugador sevillano anunció el 4 de diciembre su retirada de la selección, con la que ganó cuatro Mundiales, el último en Doha 2026. No cuelga la pala: seguirá en el circuito Premier Padel.",
+        "fecha": "2026-12-04",
+        "fuente": "https://www.analistaspadel.com/paquito-navarro-retira-seleccion-espanola/",
+        "formato": "texto",
+        "imagen": {
+          "tipo": "persona",
+          "personas": [
+            "Paquito Navarro"
+          ]
+        },
+        "recortes": [],
+        "credito": "Foto: analistaspadel.com",
+        "fondo": "posts/2026-12-06_20261207-120323/fondos/n04.jpg",
+        "imagen_estado": "foto de fondo"
+      },
+      {
+        "categoria": "Parejas",
+        "titulo": "Triay y Salazar vuelven a jugar juntas en las Finals de Barcelona",
+        "resumen": "Tras la baja de Delfi Brea, Premier Padel confirmó el 2 de diciembre la reunión de Gemma Triay y Ale Salazar. Barcelona será el último torneo profesional de Salazar; debutan ante Araújo y Marta Ortega.",
+        "fecha": "2026-12-02",
+        "fuente": "https://www.analistaspadel.com/triay-salazar-juntas-finals-barcelona-2026/",
+        "formato": "texto",
+        "imagen": {
+          "tipo": "persona",
+          "personas": [
+            "Gemma Triay",
+            "Alejandra Salazar"
+          ]
+        },
+        "recortes": [],
+        "credito": "Foto: analistaspadel.com",
+        "fondo": "posts/2026-12-06_20261207-120323/fondos/n05.jpg",
+        "imagen_estado": "foto de fondo"
+      },
+      {
         "categoria": "Torneos",
-        "titulo": "Bombazo en Acapulco: Lebrón y Augsburger caen ante Jofre y Esbrí",
-        "resumen": "Íñigo Jofre y Juanlu Esbrí eliminaron a Juan Lebrón y Leo Augsburger en cuartos del México Major y firmaron una de las grandes sorpresas del torneo.",
-        "fecha": "2026-11-27",
-        "fuente": "https://www.publimetro.com.mx/deportes/2026/11/28/bombazo-en-acapulco-lebron-y-augsburger-caen-asi-se-jugaran-las-semifinales-del-premier-padel-2026/",
+        "titulo": "Sorteo de las Premier Padel Finals: Coello-Tapia defienden corona",
+        "resumen": "Del 10 al 13 de diciembre en el Palau Sant Jordi, ocho parejas por categoría desde cuartos. Galán vuelve con Chingotto y Yanguas-Guerrero es la única pareja formada solo para el torneo, según el circuito.",
+        "fecha": "2026-12-03",
+        "fuente": "https://www.analistaspadel.com/cuadros-premier-padel-finals-barcelona-2026/",
+        "formato": "texto",
         "imagen": {
           "tipo": "ninguna"
         },
-        "formato": "texto",
         "recortes": [],
-        "credito": "Foto: publimetro.com.mx",
-        "fondo": "posts/2026-11-29_20261130-081454/fondos/n02.jpg",
+        "credito": "Foto: analistaspadel.com",
+        "fondo": "posts/2026-12-06_20261207-120323/fondos/n06.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
-        "categoria": "Ranking",
-        "titulo": "Triay y Brea se juegan el número 1 de fin de año en semifinales",
-        "resumen": "Gemma Triay y Delfi Brea se medían a Calvo y Fernández, campeonas en Dubái P1, a una victoria de asegurar el nº 1 de la temporada, según la prensa mexicana.",
-        "fecha": "2026-11-28",
-        "fuente": "https://www.eluniversal.com.mx/deportes/asi-se-jugaran-las-semifinales-del-mexico-major-premier-padel-sorpresiva-jornada-en-acapulco/",
-        "imagen": {
-          "tipo": "ninguna"
-        },
-        "formato": "texto",
-        "recortes": [],
-        "credito": "Foto: eluniversal.com.mx",
-        "fondo": "posts/2026-11-29_20261130-081454/fondos/n03.jpg",
-        "imagen_estado": "foto de fondo"
-      },
-      {
-        "categoria": "Torneos",
-        "titulo": "Bautista y Bergamini, primeras semis de Major para Jairo",
-        "resumen": "Jairo Bautista y Lucas Bergamini, cabezas de serie 11, jugaban por primera vez para Bautista unas semifinales de Major, ante Coello y Tapia, tras eliminar a Navarro y Di Nenno.",
-        "fecha": "2026-11-28",
-        "fuente": "https://www.eluniversal.com.mx/deportes/asi-se-jugaran-las-semifinales-del-mexico-major-premier-padel-sorpresiva-jornada-en-acapulco/",
-        "imagen": {
-          "tipo": "ninguna"
-        },
-        "formato": "texto",
-        "recortes": [],
-        "credito": "Foto: eluniversal.com.mx",
-        "fondo": "posts/2026-11-29_20261130-081454/fondos/n04.jpg",
-        "imagen_estado": "foto de fondo"
-      },
-      {
-        "categoria": "Otros",
-        "titulo": "Acapulco reparte billetes para las Premier Padel Finals",
-        "resumen": "El México Major fue cerrando plazas para las Finals de Barcelona. Ya hay clasificados en ambos cuadros y quedan cupos por decidir.",
-        "fecha": "2026-11-27",
-        "fuente": "https://www.padelfip.com/2026/11/day5-alfonso-celebrates-qualification-for-the-finals-libaak-keeps-dreaming-salazar-and-virseda-also-book-their-tickets-to-barcelona/",
-        "imagen": {
-          "tipo": "ninguna"
-        },
+        "categoria": "Material",
+        "titulo": "Adidas y HEAD estrenan sus palas 2027 el 1 de diciembre",
+        "resumen": "Adidas presentó 31 palas en cinco gamas (Metalbone, Arrow_Hit, Cross It, Match y Drive) con NFC en todas. HEAD renovó por completo sus familias Gravity y Speed con tecnología Tubeless.",
+        "fecha": "2026-12-01",
+        "fuente": "https://www.padeladdict.com/adidas-padel-despega-con-su-nueva-coleccion-para-2027/",
         "formato": "lista",
-        "entradilla": "Nuevos clasificados para Barcelona tras los cuartos y octavos",
+        "entradilla": "Dos gigantes lanzan colección 2027: 31 palas Adidas y nuevas Gravity y Speed",
         "grupos": [
           {
-            "titulo": "Ellos",
+            "titulo": "Adidas",
             "elementos": [
-              "Jon Sanz",
-              "Paquito Navarro",
-              "Martín Di Nenno",
-              "Fran Guerrero",
-              "Gonza Alfonso"
+              "Metalbone 2027 (Galán)",
+              "Metalbone HRD+ (Galán)",
+              "Arrow Hit Light (Ari)",
+              "Cross It Light (Martita)"
             ]
           },
           {
-            "titulo": "Ellas",
+            "titulo": "HEAD",
             "elementos": [
-              "Marina Guinart",
-              "Ale Alonso",
-              "Ale Salazar",
-              "Vero Virseda"
+              "Speed Pro X (F. Guerrero)",
+              "Gravity 2027 (control)",
+              "Speed 2027 (potencia)"
             ]
           }
         ],
-        "recortes": [],
-        "imagen_estado": "solo texto"
-      },
-      {
-        "categoria": "Torneos",
-        "titulo": "Calvo y Fernández arrollan a Ortega y Araújo y van a semifinales",
-        "resumen": "Martina Calvo y Claudia Fernández, campeonas en Dubái P1, ganaron 6-2 y 6-1 a Marta Ortega y Sofía Araújo en cuartos y se cruzaron con Triay y Brea.",
-        "fecha": "2026-11-27",
-        "fuente": "https://www.publimetro.com.mx/deportes/2026/11/28/bombazo-en-acapulco-lebron-y-augsburger-caen-asi-se-jugaran-las-semifinales-del-premier-padel-2026/",
         "imagen": {
           "tipo": "ninguna"
         },
-        "formato": "texto",
         "recortes": [],
-        "credito": "Foto: publimetro.com.mx",
-        "fondo": "posts/2026-11-29_20261130-081454/fondos/n06.jpg",
+        "credito": "Foto: padeladdict.com",
+        "fondo": "posts/2026-12-06_20261207-120323/fondos/n07.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
         "categoria": "Torneos",
-        "titulo": "Pérez y Santos, campeonas del FIP Silver de Hong Kong",
-        "resumen": "Lucia Pérez y Clarinha Santos ganaron el FIP Silver Go Park Hong Kong tras remontar en la final a Gibson y Hemmes. Es su tercer título juntas en 2026.",
-        "fecha": "2026-11-23",
-        "fuente": "https://www.padelfip.com/2026/11/perez-and-santos-crowned-champions-in-hong-kong-third-title-together-of-the-year/",
-        "imagen": {
-          "tipo": "ninguna"
-        },
+        "titulo": "Melendez y Luna cierran el FIP Silver con su quinto título en dos meses",
+        "resumen": "Pedro Melendez y Daniel Luna ganaron el último FIP Silver del año en Roeselare (final el 29/11, crónica de la FIP del 30/11). Luna llega al n.º 98, su mejor puesto, y Melendez vuelve al top 100.",
+        "fecha": "2026-11-30",
+        "fuente": "https://www.padelfip.com/2026/11/melendez-luna-five-titles-in-two-months-a-dream-end-to-the-season-in-roeselare/",
         "formato": "resultado",
-        "entradilla": "Primer FIP Silver de la carrera de Clarinha Santos",
+        "entradilla": "Quinto título en 8 torneos del CUPRA FIP Tour desde finales de septiembre",
         "resultados": [
           {
-            "ronda": "Final femenina",
-            "ganadores": "Pérez / Santos",
-            "perdedores": "Gibson / Hemmes",
-            "marcador": "1-6 7-6 6-3"
+            "ronda": "Final FIP Silver Roeselare",
+            "ganadores": "Melendez / Luna",
+            "perdedores": "Lasgoity / De Chamisso",
+            "marcador": "6-1 6-3"
           }
         ],
-        "recortes": [],
-        "imagen_estado": "solo texto"
-      },
-      {
-        "categoria": "Otros",
-        "titulo": "Ya está disponible la FIP Race Live rumbo a las Finals de Barcelona",
-        "resumen": "La FIP puso en marcha su herramienta FIP Race Live para seguir en directo la carrera por las plazas de las Premier Padel Finals de Barcelona.",
-        "fecha": "2026-11-24",
-        "fuente": "https://www.padelfip.com/es/categoria/premier-padel/",
         "imagen": {
           "tipo": "ninguna"
         },
-        "formato": "texto",
         "recortes": [],
         "imagen_estado": "solo texto"
       }
     ],
-    "caption_instagram": "🎾 ¡Lunes de Pádel! Semana de Major en Acapulco, con sorpresas y la carrera a Barcelona al rojo vivo.\n\n🏆 Cuartos del México Major: Coello/Tapia ganaron 6-4 6-2 a Valenzuela/Gil y Triay/Brea remontaron a Caldera/Goenaga (6-2 4-6 7-5).\n💥 Bombazo: Lebrón y Augsburger caen ante Jofre y Esbrí.\n🥇 Triay y Brea se jugaban el nº 1 de fin de año en semifinales ante Calvo/Fernández.\n🆕 Bautista y Bergamini, a semis de un Major (la primera de Jairo) ante Coello y Tapia.\n🎟️ Acapulco reparte billetes para las Finals: Sanz, Navarro, Di Nenno, Guerrero y Alfonso; Guinart, Alonso, Salazar y Virseda.\n🔥 Calvo y Fernández arrollan a Ortega y Araújo (6-2 6-1).\n🇭🇰 Pérez y Santos, campeonas del FIP Silver de Hong Kong (1-6 7-6 6-3 a Gibson/Hemmes).\n📊 La FIP Race Live ya está disponible rumbo a Barcelona.\n\n⚠️ La final de Acapulco se jugaba en la madrugada del lunes: a falta de confirmar campeones.\n\n¿Quién crees que se llevó el último Major del año? 👇",
-    "caption_tiktok": "🎾 Resumen de la semana: ¡Major de Acapulco! 💥 Lebrón y Augsburger caen ante Jofre y Esbrí. 🏆 Coello/Tapia y Triay/Brea, a semis. 🥇 Triay y Brea se jugaban el nº 1 del año. 🎟️ Se cierran plazas para las Finals de Barcelona. 🇭🇰 Pérez y Santos ganan el FIP Silver de Hong Kong. La final llegaba en la madrugada del lunes. ¿Quién ganó para ti? 👇",
-    "titulo_tiktok": "Sorpresas en Acapulco y carrera a las Finals de Barcelona",
+    "caption_instagram": "🎾 ¡Lunes de Pádel! Semana de cierre de temporada con historia, récords y despedidas.\n\n🏆 Coello y Tapia ganan el Mexico Major y completan los 4 Majors del año. Bea González y Paula Josemaría se llevan su primer Major juntas.\n🥇 CUPRA FIP Finals en Tarragona: Sánchez Blasco/Mouriño y Eugenio/Velasco. Raquel Eugenio, de 18 años, es la campeona más joven del torneo.\n💰 Lebrón y Augsburger ganan 150.000 € en Ekaterimburgo, el mayor premio de la historia del pádel.\n👋 Paquito Navarro dice adiós a la selección española tras 18 años y 4 Mundiales.\n💫 Triay y Salazar se reúnen en las Finals: será el último torneo de Ale.\n🏟️ Sorteo de las Premier Padel Finals de Barcelona (10-13 dic).\n🛠️ Adidas y HEAD presentan sus palas 2027.\n🔥 Melendez y Luna ganan su quinto título en dos meses en el FIP Silver de Roeselare.\n\n¿Quién se lleva las Finals de Barcelona? Cuéntanoslo en comentarios 👇",
+    "caption_tiktok": "🎾 Lo que pasó esta semana en el pádel: Coello y Tapia completan los 4 Majors, Bea y Paula ganan su primer Major juntas, Eugenio y Velasco hacen historia en Tarragona, Lebrón y Augsburger cobran 150.000 € y Paquito deja la selección. Además, Triay y Salazar vuelven a jugar juntas en las Finals. ¿Quién será campeón en Barcelona? 👇",
+    "titulo_tiktok": "Coello-Tapia, 4 Majors; 150.000 € y adiós de Paquito",
     "hashtags": [
       "#padel",
-      "#premierpadel",
       "#padelnews",
-      "#mexicomajor",
-      "#acapulco",
-      "#coellotapia",
-      "#triaybrea",
-      "#fiptour",
-      "#lunesdepadel",
+      "#premierpadel",
+      "#fippadel",
+      "#coello",
+      "#tapia",
+      "#paquitonavarro",
+      "#triay",
+      "#salazar",
       "#padelfinals",
-      "#barcelona",
-      "#padelespaña"
+      "#palas2027",
+      "#lunesdepadel"
     ],
-    "semana": "23–29 nov 2026",
-    "desde": "2026-11-23",
-    "hasta": "2026-11-29",
-    "folder": "2026-11-29_20261130-081454",
+    "semana": "30 nov – 6 dic 2026",
+    "desde": "2026-11-30",
+    "hasta": "2026-12-06",
+    "folder": "2026-12-06_20261207-120323",
     "images": [
       "slide_01.jpg",
       "slide_02.jpg",
@@ -204,8 +238,6 @@
       "slide_09.jpg",
       "slide_10.jpg"
     ],
-    "published": [
-      "instagram"
-    ]
+    "published": []
   }
 }
