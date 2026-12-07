@@ -2,16 +2,23 @@
   "status": "pending",
   "telegram_offset": 527771938,
   "draft": {
-    "titular_portada": "Coello-Tapia hacen historia: 4 Majors en un año",
+    "titular_portada": "Coello y Tapia hacen historia: 4 Majors en un año",
     "noticias": [
       {
         "categoria": "Torneos",
-        "titulo": "Coello y Tapia ganan los 4 Majors; Bea y Paula, el primero juntas",
-        "resumen": "El Mexico Major, aplazado por la lluvia, se resolvió el lunes 30. Coello y Tapia superaron a Jofre y Esbrí y son la primera pareja con los cuatro Majors del año. González y Josemaría ganaron su primer Major juntas.",
+        "titulo": "Coello y Tapia completan los 4 Majors; Bea y Paula, primer Major",
+        "resumen": "Coello y Tapia ganaron en Acapulco a Jofre y Esbrí y son la primera pareja con los cuatro Majors del año. En ellas, Josemaría y Bea González ganaron su primer Major juntas tras 163 días sin título.",
         "fecha": "2026-11-30",
         "fuente": "https://premierpadel.com/en/news/coello-tapia-logran-el-pleno-de-majors-y-gonzlez-josemara-rompen-su-sequa-de-ttulos-en-acapulco",
+        "imagen": {
+          "tipo": "persona",
+          "personas": [
+            "Agustín Tapia",
+            "Arturo Coello"
+          ]
+        },
         "formato": "resultado",
-        "entradilla": "Coello y Tapia, primeros en ganar los 4 Majors en una temporada. 14.º título del año",
+        "entradilla": "Coello-Tapia, primera pareja que gana los 4 Majors en una misma temporada",
         "resultados": [
           {
             "ronda": "Final masculina",
@@ -26,26 +33,22 @@
             "marcador": "6-4 6-3"
           }
         ],
-        "imagen": {
-          "tipo": "persona",
-          "personas": [
-            "Arturo Coello",
-            "Agustín Tapia"
-          ]
-        },
         "recortes": [],
         "credito": "Foto: premierpadel.com",
-        "fondo": "posts/2026-12-06_20261207-120323/fondos/n01.jpg",
+        "fondo": "posts/2026-12-06_20261207-191538/fondos/n01.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
         "categoria": "Torneos",
-        "titulo": "Sánchez Blasco-Mouriño y Eugenio-Velasco reinan en las CUPRA FIP Finals",
-        "resumen": "En Tarragona, Sánchez Blasco revalida título con Mouriño ante Esbrí y Bergamini. Raquel Eugenio, de 18 años, es la campeona más joven de la historia del torneo junto a Jimena Velasco, que ganaron a las cabezas de serie 1.",
+        "titulo": "CUPRA FIP Finals: Sánchez Blasco-Mouriño y Eugenio-Velasco reinan",
+        "resumen": "En Tarragona, Sánchez Blasco y Mouriño arrasaron a Esbrí y Bergamini; Eugenio y Velasco ganaron a Caldera y Goenaga. Raquel Eugenio, con 18 años, es la campeona más joven de la historia de estas Finals.",
         "fecha": "2026-12-06",
         "fuente": "https://www.padelfip.com/2026/12/sanchez-blasco-champion-for-the-second-year-in-a-row-triumphs-with-mourino-eugenio-and-velasco-end-2026-on-the-throne-in-tarragona/",
+        "imagen": {
+          "tipo": "ninguna"
+        },
         "formato": "resultado",
-        "entradilla": "Eugenio, 18 años, la campeona más joven de las CUPRA FIP Finals",
+        "entradilla": "Raquel Eugenio (18 años), la campeona más joven de las CUPRA FIP Finals",
         "resultados": [
           {
             "ronda": "Final masculina",
@@ -60,66 +63,43 @@
             "marcador": "6-3 6-2"
           }
         ],
-        "imagen": {
-          "tipo": "ninguna"
-        },
         "recortes": [],
         "imagen_estado": "solo texto"
       },
       {
-        "categoria": "Torneos",
-        "titulo": "Lebrón y Augsburger ganan el premio más alto de la historia del pádel",
-        "resumen": "Juan Lebrón y Leo Augsburger remontaron a Chingotto y Stupaczuk en el Master Final de la RCC Padel League, en Ekaterimburgo (Rusia). Se llevaron 150.000 € y dos Porsche; los finalistas cobraron 100.000 €.",
+        "categoria": "Otros",
+        "titulo": "Lebrón y Augsburger ganan 150.000 € en la RCC Padel League",
+        "resumen": "Lebrón y Augsburger remontaron a Chingotto y Stupaczuk en el Master Final de Ekaterimburgo (Rusia) y se llevaron 150.000 euros y dos Porsche, presentado como el mayor premio de la historia del pádel. No es un torneo Premier Padel.",
         "fecha": "2026-12-06",
         "fuente": "https://www.padeladdict.com/lebron-augsburger-campeones-rcc-padel-league-150000-euros/",
+        "imagen": {
+          "tipo": "persona",
+          "personas": [
+            "Juan Lebrón"
+          ]
+        },
         "formato": "resultado",
-        "entradilla": "150.000 € para los campeones: el mayor premio en un torneo de pádel",
+        "entradilla": "150.000 € y dos Porsche: el mayor premio de la historia del pádel",
         "resultados": [
           {
-            "ronda": "Final Master RCC Padel League",
+            "ronda": "Final Master Final RCC",
             "ganadores": "Lebrón / Augsburger",
             "perdedores": "Chingotto / Stupaczuk",
             "marcador": "3-6 6-1 7-5"
           }
         ],
-        "imagen": {
-          "tipo": "persona",
-          "personas": [
-            "Juan Lebrón",
-            "Leandro Augsburger"
-          ]
-        },
         "recortes": [
-          "posts/2026-12-06_20261207-120323/recortes/n03_0.png"
+          "posts/2026-12-06_20261207-191538/recortes/n03_0.png"
         ],
         "credito": "Foto: padeladdict.com",
         "imagen_estado": "recorte"
       },
       {
-        "categoria": "Selecciones",
-        "titulo": "Paquito Navarro se despide de la selección española tras 18 años",
-        "resumen": "El jugador sevillano anunció el 4 de diciembre su retirada de la selección, con la que ganó cuatro Mundiales, el último en Doha 2026. No cuelga la pala: seguirá en el circuito Premier Padel.",
-        "fecha": "2026-12-04",
-        "fuente": "https://www.analistaspadel.com/paquito-navarro-retira-seleccion-espanola/",
-        "formato": "texto",
-        "imagen": {
-          "tipo": "persona",
-          "personas": [
-            "Paquito Navarro"
-          ]
-        },
-        "recortes": [],
-        "credito": "Foto: analistaspadel.com",
-        "fondo": "posts/2026-12-06_20261207-120323/fondos/n04.jpg",
-        "imagen_estado": "foto de fondo"
-      },
-      {
         "categoria": "Parejas",
-        "titulo": "Triay y Salazar vuelven a jugar juntas en las Finals de Barcelona",
-        "resumen": "Tras la baja de Delfi Brea, Premier Padel confirmó el 2 de diciembre la reunión de Gemma Triay y Ale Salazar. Barcelona será el último torneo profesional de Salazar; debutan ante Araújo y Marta Ortega.",
-        "fecha": "2026-12-02",
-        "fuente": "https://www.analistaspadel.com/triay-salazar-juntas-finals-barcelona-2026/",
-        "formato": "texto",
+        "titulo": "Triay y Salazar se reúnen en las Finals: el último baile de Ale",
+        "resumen": "Tras la baja de Delfi Brea, Gemma Triay jugará con Alejandra Salazar en Barcelona (10-13 dic), el último torneo de la leyenda madrileña. También debutan como pareja Yanguas/Guerrero y Osoro/Virseda.",
+        "fecha": "2026-12-04",
+        "fuente": "https://premierpadel.com/en/news/salazar-tendr-su-ltimo-baile-junto-a-triay-y-osoro-ser-la-nica-debutante-de-las-16-clasificadas-para-las-finals",
         "imagen": {
           "tipo": "persona",
           "personas": [
@@ -127,105 +107,111 @@
             "Alejandra Salazar"
           ]
         },
+        "formato": "lista",
+        "entradilla": "Salazar se despide del pádel profesional en Barcelona, del 10 al 13 de diciembre",
+        "grupos": [
+          {
+            "titulo": "Ellas",
+            "elementos": [
+              "Triay / Salazar",
+              "Osoro / Virseda"
+            ]
+          },
+          {
+            "titulo": "Ellos",
+            "elementos": [
+              "Yanguas / Guerrero"
+            ]
+          }
+        ],
         "recortes": [],
-        "credito": "Foto: analistaspadel.com",
-        "fondo": "posts/2026-12-06_20261207-120323/fondos/n05.jpg",
+        "credito": "Foto: premierpadel.com",
+        "fondo": "posts/2026-12-06_20261207-191538/fondos/n04.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
-        "categoria": "Torneos",
-        "titulo": "Sorteo de las Premier Padel Finals: Coello-Tapia defienden corona",
-        "resumen": "Del 10 al 13 de diciembre en el Palau Sant Jordi, ocho parejas por categoría desde cuartos. Galán vuelve con Chingotto y Yanguas-Guerrero es la única pareja formada solo para el torneo, según el circuito.",
-        "fecha": "2026-12-03",
-        "fuente": "https://www.analistaspadel.com/cuadros-premier-padel-finals-barcelona-2026/",
-        "formato": "texto",
+        "categoria": "Retiradas",
+        "titulo": "Paquito Navarro se retira de la selección española",
+        "resumen": "Tras 18 años, nueve Mundiales y cuatro títulos mundiales (el último en Doha 2026), el sevillano de 37 años deja la selección. No se retira del circuito: seguirá compitiendo en Premier Padel.",
+        "fecha": "2026-12-04",
+        "fuente": "https://www.analistaspadel.com/paquito-navarro-retira-seleccion-espanola/",
         "imagen": {
-          "tipo": "ninguna"
+          "tipo": "persona",
+          "personas": [
+            "Paquito Navarro"
+          ]
         },
+        "formato": "texto",
         "recortes": [],
         "credito": "Foto: analistaspadel.com",
-        "fondo": "posts/2026-12-06_20261207-120323/fondos/n06.jpg",
+        "fondo": "posts/2026-12-06_20261207-191538/fondos/n05.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
         "categoria": "Material",
-        "titulo": "Adidas y HEAD estrenan sus palas 2027 el 1 de diciembre",
-        "resumen": "Adidas presentó 31 palas en cinco gamas (Metalbone, Arrow_Hit, Cross It, Match y Drive) con NFC en todas. HEAD renovó por completo sus familias Gravity y Speed con tecnología Tubeless.",
+        "titulo": "Adidas Padel presenta su colección 2027: 31 palas",
+        "resumen": "El 1 de diciembre salió a la venta 'Your Journey, Your Game': 31 palas en cinco gamas, con tres Metalbone para Ale Galán y modelos de Ari Sánchez y Martita Ortega, además de paleteros y mochilas.",
         "fecha": "2026-12-01",
         "fuente": "https://www.padeladdict.com/adidas-padel-despega-con-su-nueva-coleccion-para-2027/",
-        "formato": "lista",
-        "entradilla": "Dos gigantes lanzan colección 2027: 31 palas Adidas y nuevas Gravity y Speed",
-        "grupos": [
-          {
-            "titulo": "Adidas",
-            "elementos": [
-              "Metalbone 2027 (Galán)",
-              "Metalbone HRD+ (Galán)",
-              "Arrow Hit Light (Ari)",
-              "Cross It Light (Martita)"
-            ]
-          },
-          {
-            "titulo": "HEAD",
-            "elementos": [
-              "Speed Pro X (F. Guerrero)",
-              "Gravity 2027 (control)",
-              "Speed 2027 (potencia)"
-            ]
-          }
-        ],
         "imagen": {
           "tipo": "ninguna"
         },
+        "formato": "texto",
         "recortes": [],
         "credito": "Foto: padeladdict.com",
-        "fondo": "posts/2026-12-06_20261207-120323/fondos/n07.jpg",
+        "fondo": "posts/2026-12-06_20261207-191538/fondos/n06.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
         "categoria": "Torneos",
-        "titulo": "Melendez y Luna cierran el FIP Silver con su quinto título en dos meses",
-        "resumen": "Pedro Melendez y Daniel Luna ganaron el último FIP Silver del año en Roeselare (final el 29/11, crónica de la FIP del 30/11). Luna llega al n.º 98, su mejor puesto, y Melendez vuelve al top 100.",
+        "titulo": "Meléndez y Luna ganan su 5.º título en dos meses en Roeselare",
+        "resumen": "Pedro Meléndez y Dani Luna ganaron el último FIP Silver del año en Roeselare (Bélgica) y suman cinco títulos del CUPRA FIP Tour desde finales de septiembre. Luna alcanza el puesto 98, su mejor ranking.",
         "fecha": "2026-11-30",
         "fuente": "https://www.padelfip.com/2026/11/melendez-luna-five-titles-in-two-months-a-dream-end-to-the-season-in-roeselare/",
-        "formato": "resultado",
-        "entradilla": "Quinto título en 8 torneos del CUPRA FIP Tour desde finales de septiembre",
-        "resultados": [
-          {
-            "ronda": "Final FIP Silver Roeselare",
-            "ganadores": "Melendez / Luna",
-            "perdedores": "Lasgoity / De Chamisso",
-            "marcador": "6-1 6-3"
-          }
-        ],
         "imagen": {
           "tipo": "ninguna"
         },
+        "formato": "texto",
+        "recortes": [],
+        "imagen_estado": "solo texto"
+      },
+      {
+        "categoria": "Otros",
+        "titulo": "La FIP presenta su World Padel Report 2026 en Bruselas",
+        "resumen": "El 1 de diciembre la FIP presentó su informe sobre el desarrollo global del pádel en la oficina de los Comités Olímpicos Europeos en Bruselas, ante representantes del Movimiento Olímpico y de instituciones europeas.",
+        "fecha": "2026-12-01",
+        "fuente": "https://www.padelfip.com/2026/12/fip-world-padel-report-2026-presented-to-the-olympic-movement-and-european-institutions-in-brussels/",
+        "imagen": {
+          "tipo": "ninguna"
+        },
+        "formato": "texto",
         "recortes": [],
         "imagen_estado": "solo texto"
       }
     ],
-    "caption_instagram": "🎾 ¡Lunes de Pádel! Semana de cierre de temporada con historia, récords y despedidas.\n\n🏆 Coello y Tapia ganan el Mexico Major y completan los 4 Majors del año. Bea González y Paula Josemaría se llevan su primer Major juntas.\n🥇 CUPRA FIP Finals en Tarragona: Sánchez Blasco/Mouriño y Eugenio/Velasco. Raquel Eugenio, de 18 años, es la campeona más joven del torneo.\n💰 Lebrón y Augsburger ganan 150.000 € en Ekaterimburgo, el mayor premio de la historia del pádel.\n👋 Paquito Navarro dice adiós a la selección española tras 18 años y 4 Mundiales.\n💫 Triay y Salazar se reúnen en las Finals: será el último torneo de Ale.\n🏟️ Sorteo de las Premier Padel Finals de Barcelona (10-13 dic).\n🛠️ Adidas y HEAD presentan sus palas 2027.\n🔥 Melendez y Luna ganan su quinto título en dos meses en el FIP Silver de Roeselare.\n\n¿Quién se lleva las Finals de Barcelona? Cuéntanoslo en comentarios 👇",
-    "caption_tiktok": "🎾 Lo que pasó esta semana en el pádel: Coello y Tapia completan los 4 Majors, Bea y Paula ganan su primer Major juntas, Eugenio y Velasco hacen historia en Tarragona, Lebrón y Augsburger cobran 150.000 € y Paquito deja la selección. Además, Triay y Salazar vuelven a jugar juntas en las Finals. ¿Quién será campeón en Barcelona? 👇",
-    "titulo_tiktok": "Coello-Tapia, 4 Majors; 150.000 € y adiós de Paquito",
+    "caption_instagram": "🎾 Semana de cierre de temporada y MUCHO pádel. Esto es lo que pasó entre el 30 de noviembre y el 6 de diciembre 👇\n\n🏆 Coello y Tapia ganan en Acapulco (6-2 4-6 6-3 a Jofre/Esbrí) y son la primera pareja con los 4 Majors del año. Bea y Paula, su primer Major juntas.\n🥇 CUPRA FIP Finals (Tarragona): Sánchez Blasco/Mouriño y Eugenio/Velasco campeones. Raquel Eugenio, con 18 años, la más joven de la historia.\n💶 Lebrón y Augsburger se llevan 150.000 € y dos Porsche en la RCC Padel League tras remontar a Chingotto/Stupaczuk.\n💫 Triazar vuelve: Triay y Salazar jugarán juntas las Finals de Barcelona, el último torneo de Ale.\n👋 Paquito Navarro deja la selección española tras 18 años y 4 Mundiales. Sigue en el circuito.\n🛍️ Adidas Padel lanza su colección 2027: 31 palas en 5 gamas.\n🔥 Meléndez y Luna, 5 títulos FIP en dos meses tras ganar el FIP Silver de Roeselare.\n🌍 La FIP presenta su World Padel Report 2026 en Bruselas.\n\nAhora todo el foco, en el Palau Sant Jordi (10-13 dic). ¿Quién gana las Finals? 👇 ¿Y cuál es tu pareja favorita para 2027?",
+    "caption_tiktok": "🎾 El resumen de la semana en el pádel: Coello y Tapia ganan los 4 Majors del año 🏆, Eugenio y Velasco (18 y 22 años) campeonas en Tarragona, Lebrón y Augsburger se llevan 150.000 € y dos Porsche 💶, Triay y Salazar juntas en el último torneo de Ale 💫 y Paquito dice adiós a la selección 👋. ¿Quién gana las Finals de Barcelona? Cuéntanoslo en comentarios 👇",
+    "titulo_tiktok": "Coello y Tapia hacen historia y Paquito deja la selección",
     "hashtags": [
       "#padel",
-      "#padelnews",
+      "#padelespaña",
       "#premierpadel",
-      "#fippadel",
+      "#lunesdepadel",
       "#coello",
       "#tapia",
+      "#fip",
+      "#padelnews",
+      "#bea",
+      "#paula",
+      "#alesalazar",
       "#paquitonavarro",
-      "#triay",
-      "#salazar",
-      "#padelfinals",
-      "#palas2027",
-      "#lunesdepadel"
+      "#finals",
+      "#padeltok"
     ],
     "semana": "30 nov – 6 dic 2026",
     "desde": "2026-11-30",
     "hasta": "2026-12-06",
-    "folder": "2026-12-06_20261207-120323",
+    "folder": "2026-12-06_20261207-191538",
     "images": [
       "slide_01.jpg",
       "slide_02.jpg",
@@ -237,7 +223,6 @@
       "slide_08.jpg",
       "slide_09.jpg",
       "slide_10.jpg"
-    ],
-    "published": []
+    ]
   }
 }
