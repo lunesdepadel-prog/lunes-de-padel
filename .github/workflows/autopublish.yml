@@ -1,7 +1,7 @@
 name: Publicar los lunes
 
 on:
-  workflow_dispatch:          # lo lanza cron-job.org cada lunes a las 12:00 (Europe/Madrid)
+  workflow_dispatch:          # lo lanza cron-job.org cada lunes a las 12:00, 12:30, 13:00 y 13:30 (Europe/Madrid)
   schedule:
     - cron: "20 11,12,13 * * 1"   # respaldo por si falla cron-job.org (hora UTC); si ya está publicado no hace nada
 
@@ -43,6 +43,14 @@ jobs:
           key: rembg-isnet-general-use
       - run: pip install -r requirements.txt
       - run: python -m diario.autopublish
+      - name: Avisar por Telegram si ha fallado
+        if: failure()
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=⚠️ Ha fallado «${{ github.workflow }}». Se reintenta solo cada media hora hasta las 13:30. Detalles: ${RUN_URL}" > /dev/null
       - name: Guardar estado
         if: always()
         run: |
