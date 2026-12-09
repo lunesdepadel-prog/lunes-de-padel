@@ -2,8 +2,8 @@ name: Borrador semanal
 
 on:
   schedule:
-    - cron: "0 6 * * 1"   # lunes 06:00 UTC = 08:00 en España en horario de verano (07:00 en invierno)
-  workflow_dispatch:       # botón "Run workflow" para lanzarlo a mano
+    - cron: "0 6 * * 1"   # respaldo (hora UTC); el aviso principal lo da cron-job.org a las 7:00 de España
+  workflow_dispatch:       # lo lanza cron-job.org cada lunes a las 7:00 (Europe/Madrid), o el botón "Run workflow"
 
 permissions:
   contents: write
@@ -38,6 +38,14 @@ jobs:
           key: rembg-isnet-general-use
       - run: pip install -r requirements.txt
       - run: python -m diario.generate
+      - name: Avisar por Telegram si ha fallado
+        if: failure()
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=⚠️ Ha fallado «${{ github.workflow }}». Si es lunes, a las 12:00 lo intento de nuevo y publico igualmente. Detalles: ${RUN_URL}" > /dev/null
       - name: Guardar borrador en el repositorio
         if: always()
         run: |
