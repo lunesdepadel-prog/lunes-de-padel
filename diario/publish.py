@@ -12,6 +12,19 @@ def publish() -> None:
     base = config.pages_base_url()
     urls = [f"{base}/posts/{draft['folder']}/{name}" for name in draft["images"]]
     hashtags = " ".join(draft.get("hashtags", []))
+
+    # Instagram descarga las imágenes de GitHub Pages: tienen que estar desplegadas antes de llamarle
+    try:
+        from .pages import preparar_imagenes
+
+        preparar_imagenes(urls)
+    except Exception as exc:  # noqa: BLE001
+        telegram.send_text(
+            f"❌ No he publicado todavía: {exc}.\n\nEl borrador sigue pendiente. "
+            "Los lunes se reintenta solo cada media hora hasta las 13:30; también puedes enviar /publicar."
+        )
+        return
+
     results = []
     done = set(draft.get("published", []))  # redes ya publicadas, para no duplicar si se reintenta
 
@@ -47,7 +60,7 @@ def publish() -> None:
     state.save(st)
     resumen = "\n".join(results) or "Este borrador ya estaba publicado en todas las redes activas."
     if not ok:
-        resumen += "\n\nEl borrador sigue pendiente. Cuando lo arregles, vuelve a enviar /publicar; solo se reintentará la red que falló."
+        resumen += "\n\nEl borrador sigue pendiente. Los lunes se reintenta solo cada media hora hasta las 13:30; también puedes enviar /publicar. Solo se reintenta la red que falló."
     telegram.send_text(resumen)
 
     # TikTok no permite publicar solo desde una cuenta como esta: se deja todo listo para subirlo a mano

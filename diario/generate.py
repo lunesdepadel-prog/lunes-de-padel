@@ -64,6 +64,14 @@ def main() -> None:
             refresh_token()
         except Exception as exc:  # noqa: BLE001
             print(f"⚠️ No se pudo renovar el token de Instagram: {exc}")
+
+    # Si GitHub lanza la tarea tarde (el 7 de diciembre arrancó a las 19:13) y el borrador de esta semana
+    # ya existe (pendiente, publicado o cancelado), no se rehace: así no se pisa lo ya publicado.
+    _, domingo = previous_week()
+    st = state.load()
+    if (st.get("draft") or {}).get("hasta") == domingo.isoformat() and st.get("status") in ("pending", "published", "cancelled"):
+        print(f"El borrador de esta semana ya existe (estado «{st['status']}»). No hago nada.")
+        return
     generate()
 
 

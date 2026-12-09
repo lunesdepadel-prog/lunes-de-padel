@@ -156,6 +156,12 @@ def handle_edits(cmds: list[tuple[str, dict]]) -> None:
 
 
 def main() -> None:
+    try:
+        from .autopublish import avisar_si_falta_borrador
+
+        avisar_si_falta_borrador()
+    except Exception as exc:  # noqa: BLE001
+        print(f"⚠️ No se pudo comprobar si falta el borrador: {exc}")
     st = state.load()
     updates = telegram.get_updates(st.get("telegram_offset", 0))
     if not updates:
