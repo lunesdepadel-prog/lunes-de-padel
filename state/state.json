@@ -1,5 +1,5 @@
 {
-  "status": "pending",
+  "status": "published",
   "telegram_offset": 527771939,
   "draft": {
     "titular_portada": "Coello y Tapia hacen historia: 4 Majors en un año",
@@ -223,6 +223,9 @@
       "slide_08.jpg",
       "slide_09.jpg",
       "slide_10.jpg"
+    ],
+    "published": [
+      "instagram"
     ]
   }
 }
