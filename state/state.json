@@ -1,217 +1,208 @@
 {
-  "status": "published",
+  "status": "pending",
   "telegram_offset": 527771939,
   "draft": {
-    "titular_portada": "Coello y Tapia hacen historia: 4 Majors en un año",
+    "titular_portada": "Lebrón y Augsburger, Maestros; Salazar se despide",
     "noticias": [
       {
         "categoria": "Torneos",
-        "titulo": "Coello y Tapia completan los 4 Majors; Bea y Paula, primer Major",
-        "resumen": "Coello y Tapia ganaron en Acapulco a Jofre y Esbrí y son la primera pareja con los cuatro Majors del año. En ellas, Josemaría y Bea González ganaron su primer Major juntas tras 163 días sin título.",
-        "fecha": "2026-11-30",
-        "fuente": "https://premierpadel.com/en/news/coello-tapia-logran-el-pleno-de-majors-y-gonzlez-josemara-rompen-su-sequa-de-ttulos-en-acapulco",
-        "imagen": {
-          "tipo": "persona",
-          "personas": [
-            "Agustín Tapia",
-            "Arturo Coello"
-          ]
-        },
+        "titulo": "Lebrón-Augsburger y Josemaría-González, Maestros en Barcelona",
+        "resumen": "Lebrón y Augsburger superaron a Tapia y Coello (7-5, 6-7, 7-6) en 2h45 y Josemaría y González ganaron a Fernández y Calvo (6-4, 6-2) en las Premier Padel Finals del Palau Sant Jordi.",
+        "fecha": "2026-12-13",
+        "fuente": "https://www.padeladdict.com/resultados-finales-premier-padel-finals-2026/",
         "formato": "resultado",
-        "entradilla": "Coello-Tapia, primera pareja que gana los 4 Majors en una misma temporada",
+        "entradilla": "Primer título en las Finals para Lebrón tras 2h45 ante los números 1",
         "resultados": [
           {
             "ronda": "Final masculina",
-            "ganadores": "Coello / Tapia",
-            "perdedores": "Jofre / Esbrí",
-            "marcador": "6-2 4-6 6-3"
+            "ganadores": "Lebrón / Augsburger",
+            "perdedores": "Tapia / Coello",
+            "marcador": "7-5 6-7 7-6"
           },
           {
             "ronda": "Final femenina",
-            "ganadores": "González / Josemaría",
-            "perdedores": "Calvo / Fernández",
-            "marcador": "6-4 6-3"
+            "ganadores": "Josemaría / González",
+            "perdedores": "Fernández / Calvo",
+            "marcador": "6-4 6-2"
           }
         ],
+        "imagen": {
+          "tipo": "persona",
+          "personas": [
+            "Juan Lebrón",
+            "Leo Augsburger"
+          ]
+        },
         "recortes": [],
-        "credito": "Foto: premierpadel.com",
-        "fondo": "posts/2026-12-06_20261207-191538/fondos/n01.jpg",
+        "credito": "Foto: padeladdict.com",
+        "fondo": "posts/2026-12-13_20261214-070349/fondos/n01.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
-        "categoria": "Torneos",
-        "titulo": "CUPRA FIP Finals: Sánchez Blasco-Mouriño y Eugenio-Velasco reinan",
-        "resumen": "En Tarragona, Sánchez Blasco y Mouriño arrasaron a Esbrí y Bergamini; Eugenio y Velasco ganaron a Caldera y Goenaga. Raquel Eugenio, con 18 años, es la campeona más joven de la historia de estas Finals.",
-        "fecha": "2026-12-06",
-        "fuente": "https://www.padelfip.com/2026/12/sanchez-blasco-champion-for-the-second-year-in-a-row-triumphs-with-mourino-eugenio-and-velasco-end-2026-on-the-throne-in-tarragona/",
-        "imagen": {
-          "tipo": "ninguna"
-        },
-        "formato": "resultado",
-        "entradilla": "Raquel Eugenio (18 años), la campeona más joven de las CUPRA FIP Finals",
-        "resultados": [
-          {
-            "ronda": "Final masculina",
-            "ganadores": "Sánchez Blasco / Mouriño",
-            "perdedores": "Esbrí / Bergamini",
-            "marcador": "6-1 6-2"
-          },
-          {
-            "ronda": "Final femenina",
-            "ganadores": "Eugenio / Velasco",
-            "perdedores": "Caldera / Goenaga",
-            "marcador": "6-3 6-2"
-          }
-        ],
-        "recortes": [],
-        "imagen_estado": "solo texto"
-      },
-      {
-        "categoria": "Otros",
-        "titulo": "Lebrón y Augsburger ganan 150.000 € en la RCC Padel League",
-        "resumen": "Lebrón y Augsburger remontaron a Chingotto y Stupaczuk en el Master Final de Ekaterimburgo (Rusia) y se llevaron 150.000 euros y dos Porsche, presentado como el mayor premio de la historia del pádel. No es un torneo Premier Padel.",
-        "fecha": "2026-12-06",
-        "fuente": "https://www.padeladdict.com/lebron-augsburger-campeones-rcc-padel-league-150000-euros/",
+        "categoria": "Retiradas",
+        "titulo": "Ale Salazar se retira tras 26 temporadas y 59 títulos",
+        "resumen": "Su último partido fue en los cuartos de las Premier Padel Finals el 10 de diciembre: Gemma Triay se lesionó con 3-2 en el primer set y la pareja tuvo que retirarse.",
+        "fecha": "2026-12-10",
+        "fuente": "https://elfolio.es/retirada-de-alejandra-salazar-del-padel/",
+        "formato": "texto",
         "imagen": {
           "tipo": "persona",
           "personas": [
-            "Juan Lebrón"
+            "Alejandra Salazar"
           ]
         },
-        "formato": "resultado",
-        "entradilla": "150.000 € y dos Porsche: el mayor premio de la historia del pádel",
-        "resultados": [
-          {
-            "ronda": "Final Master Final RCC",
-            "ganadores": "Lebrón / Augsburger",
-            "perdedores": "Chingotto / Stupaczuk",
-            "marcador": "3-6 6-1 7-5"
-          }
-        ],
+        "recortes": [],
+        "credito": "Foto: elfolio.es",
+        "fondo": "posts/2026-12-13_20261214-070349/fondos/n02.jpg",
+        "imagen_estado": "foto de fondo"
+      },
+      {
+        "categoria": "Otros",
+        "titulo": "Gemma Triay se rompe el tendón de Aquiles y pasará por quirófano",
+        "resumen": "Las pruebas confirmaron la rotura del Aquiles derecho tras su lesión en las Finals. No hay plazo oficial de recuperación y su inicio de 2027 queda en duda; Delfi Brea también está operada del tobillo.",
+        "fecha": "2026-12-11",
+        "fuente": "https://www.padeladdict.com/gemma-triay-lesion-tendon-aquiles/",
+        "formato": "texto",
+        "imagen": {
+          "tipo": "persona",
+          "personas": [
+            "Gemma Triay"
+          ]
+        },
         "recortes": [
-          "posts/2026-12-06_20261207-191538/recortes/n03_0.png"
+          "posts/2026-12-13_20261214-070349/recortes/n03_0.png"
         ],
         "credito": "Foto: padeladdict.com",
         "imagen_estado": "recorte"
       },
       {
         "categoria": "Parejas",
-        "titulo": "Triay y Salazar se reúnen en las Finals: el último baile de Ale",
-        "resumen": "Tras la baja de Delfi Brea, Gemma Triay jugará con Alejandra Salazar en Barcelona (10-13 dic), el último torneo de la leyenda madrileña. También debutan como pareja Yanguas/Guerrero y Osoro/Virseda.",
-        "fecha": "2026-12-04",
-        "fuente": "https://premierpadel.com/en/news/salazar-tendr-su-ltimo-baile-junto-a-triay-y-osoro-ser-la-nica-debutante-de-las-16-clasificadas-para-las-finals",
+        "titulo": "Ari Sánchez y Andrea Ustero no seguirán juntas en 2027",
+        "resumen": "Ari Sánchez lo confirmó en Instagram un día después de caer en cuartos de las Finals. La pareja cierra un año con cinco títulos. Suena el regreso con Paula Josemaría, aún sin confirmar.",
+        "fecha": "2026-12-12",
+        "fuente": "https://padel-magazine.es/Ari-S%C3%A1nchez--primero-en-p%C3%A1del--formaliza-su-separaci%C3%B3n-de-Andrea-Ustero-y-regresa-con-Paula-Josemaria-en-2027./",
+        "formato": "texto",
         "imagen": {
-          "tipo": "persona",
-          "personas": [
-            "Gemma Triay",
-            "Alejandra Salazar"
-          ]
+          "tipo": "ninguna"
         },
+        "recortes": [],
+        "credito": "Foto: padel-magazine.es",
+        "fondo": "posts/2026-12-13_20261214-070349/fondos/n04.jpg",
+        "imagen_estado": "foto de fondo"
+      },
+      {
+        "categoria": "Parejas",
+        "titulo": "Yanguas y Goñi, nueva pareja para 2027 en Premier Padel",
+        "resumen": "Mike Yanguas y Aimar Goñi jugarán juntos tras romper con Coki Nieto y Edu Alonso. Además, Tello y Arce confirman su separación: las Finals fueron su último torneo.",
+        "fecha": "2026-12-07",
+        "fuente": "https://www.padeladdict.com/yanguas-goni-nueva-pareja-2027/",
         "formato": "lista",
-        "entradilla": "Salazar se despide del pádel profesional en Barcelona, del 10 al 13 de diciembre",
+        "entradilla": "El mercado masculino de 2027 empieza a moverse tras las Finals",
         "grupos": [
           {
-            "titulo": "Ellas",
+            "titulo": "Nueva pareja 2027",
             "elementos": [
-              "Triay / Salazar",
-              "Osoro / Virseda"
+              "Yanguas / Goñi"
             ]
           },
           {
-            "titulo": "Ellos",
+            "titulo": "Se separan",
             "elementos": [
-              "Yanguas / Guerrero"
+              "Tello / Arce",
+              "Goñi / Alonso",
+              "Yanguas / Nieto"
             ]
           }
         ],
+        "imagen": {
+          "tipo": "ninguna"
+        },
         "recortes": [],
-        "credito": "Foto: premierpadel.com",
-        "fondo": "posts/2026-12-06_20261207-191538/fondos/n04.jpg",
+        "credito": "Foto: padeladdict.com",
+        "fondo": "posts/2026-12-13_20261214-070349/fondos/n05.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
-        "categoria": "Retiradas",
-        "titulo": "Paquito Navarro se retira de la selección española",
-        "resumen": "Tras 18 años, nueve Mundiales y cuatro títulos mundiales (el último en Doha 2026), el sevillano de 37 años deja la selección. No se retira del circuito: seguirá compitiendo en Premier Padel.",
-        "fecha": "2026-12-04",
-        "fuente": "https://www.analistaspadel.com/paquito-navarro-retira-seleccion-espanola/",
+        "categoria": "Ranking",
+        "titulo": "Coello y Tapia cierran 2026 con 14 títulos y como números 1",
+        "resumen": "Los Golden Boys llegaron a Barcelona como números 1 y campeones defensores tras un año récord con 14 títulos, pero cayeron en la final de las Finals ante Lebrón y Augsburger.",
+        "fecha": "2026-12-13",
+        "fuente": "https://www.theolivepress.es/spain-news/2026/12/10/premier-padel-finals-barcelona-palau-sant-jordi/",
+        "formato": "texto",
         "imagen": {
           "tipo": "persona",
           "personas": [
-            "Paquito Navarro"
+            "Arturo Coello",
+            "Agustín Tapia"
           ]
         },
-        "formato": "texto",
         "recortes": [],
-        "credito": "Foto: analistaspadel.com",
-        "fondo": "posts/2026-12-06_20261207-191538/fondos/n05.jpg",
+        "credito": "Foto: theolivepress.es",
+        "fondo": "posts/2026-12-13_20261214-070349/fondos/n06.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
-        "categoria": "Material",
-        "titulo": "Adidas Padel presenta su colección 2027: 31 palas",
-        "resumen": "El 1 de diciembre salió a la venta 'Your Journey, Your Game': 31 palas en cinco gamas, con tres Metalbone para Ale Galán y modelos de Ari Sánchez y Martita Ortega, además de paleteros y mochilas.",
-        "fecha": "2026-12-01",
-        "fuente": "https://www.padeladdict.com/adidas-padel-despega-con-su-nueva-coleccion-para-2027/",
+        "categoria": "Parejas",
+        "titulo": "Triay y Brea separarían caminos tras dos años en la cima",
+        "resumen": "Libertad Digital adelantó el 8 de diciembre el fin de la pareja número 1 y una unión Triay-Josemaría en 2027. Aún sin confirmación oficial y condicionado por la lesión de Gemma.",
+        "fecha": "2026-12-08",
+        "fuente": "https://menorcaaldia.com/articulo/deportes/gemma-triay-y-delfi-brea-separan-sus-caminos-tras-dos-anos-en-lo-mas-alto-del-padel-mundial",
+        "formato": "texto",
         "imagen": {
           "tipo": "ninguna"
         },
-        "formato": "texto",
-        "recortes": [],
-        "credito": "Foto: padeladdict.com",
-        "fondo": "posts/2026-12-06_20261207-191538/fondos/n06.jpg",
-        "imagen_estado": "foto de fondo"
-      },
-      {
-        "categoria": "Torneos",
-        "titulo": "Meléndez y Luna ganan su 5.º título en dos meses en Roeselare",
-        "resumen": "Pedro Meléndez y Dani Luna ganaron el último FIP Silver del año en Roeselare (Bélgica) y suman cinco títulos del CUPRA FIP Tour desde finales de septiembre. Luna alcanza el puesto 98, su mejor ranking.",
-        "fecha": "2026-11-30",
-        "fuente": "https://www.padelfip.com/2026/11/melendez-luna-five-titles-in-two-months-a-dream-end-to-the-season-in-roeselare/",
-        "imagen": {
-          "tipo": "ninguna"
-        },
-        "formato": "texto",
         "recortes": [],
         "imagen_estado": "solo texto"
       },
       {
-        "categoria": "Otros",
-        "titulo": "La FIP presenta su World Padel Report 2026 en Bruselas",
-        "resumen": "El 1 de diciembre la FIP presentó su informe sobre el desarrollo global del pádel en la oficina de los Comités Olímpicos Europeos en Bruselas, ante representantes del Movimiento Olímpico y de instituciones europeas.",
-        "fecha": "2026-12-01",
-        "fuente": "https://www.padelfip.com/2026/12/fip-world-padel-report-2026-presented-to-the-olympic-movement-and-european-institutions-in-brussels/",
+        "categoria": "Material",
+        "titulo": "Black Crown presenta sus palas 2027 y estrena web",
+        "resumen": "Ocho modelos nuevos en cuatro familias, con valoración de 1 a 10 en control, potencia, manejo, punto dulce y confort. Estrena blackcrown.es con un selector de palas.",
+        "fecha": "2026-12-08",
+        "fuente": "https://www.padelspain.net/material/836569/black-crown-presenta-su-coleccion-de-palas-2027-y-estrena-una-nueva-web-con-recomendador-personalizado/",
+        "formato": "lista",
+        "entradilla": "8 palas nuevas en 4 familias y web renovada para elegir pala",
+        "grupos": [
+          {
+            "titulo": "Familias 2027",
+            "elementos": [
+              "Special",
+              "Patron",
+              "Piton",
+              "Gladius"
+            ]
+          }
+        ],
         "imagen": {
           "tipo": "ninguna"
         },
-        "formato": "texto",
         "recortes": [],
         "imagen_estado": "solo texto"
       }
     ],
-    "caption_instagram": "🎾 Semana de cierre de temporada y MUCHO pádel. Esto es lo que pasó entre el 30 de noviembre y el 6 de diciembre 👇\n\n🏆 Coello y Tapia ganan en Acapulco (6-2 4-6 6-3 a Jofre/Esbrí) y son la primera pareja con los 4 Majors del año. Bea y Paula, su primer Major juntas.\n🥇 CUPRA FIP Finals (Tarragona): Sánchez Blasco/Mouriño y Eugenio/Velasco campeones. Raquel Eugenio, con 18 años, la más joven de la historia.\n💶 Lebrón y Augsburger se llevan 150.000 € y dos Porsche en la RCC Padel League tras remontar a Chingotto/Stupaczuk.\n💫 Triazar vuelve: Triay y Salazar jugarán juntas las Finals de Barcelona, el último torneo de Ale.\n👋 Paquito Navarro deja la selección española tras 18 años y 4 Mundiales. Sigue en el circuito.\n🛍️ Adidas Padel lanza su colección 2027: 31 palas en 5 gamas.\n🔥 Meléndez y Luna, 5 títulos FIP en dos meses tras ganar el FIP Silver de Roeselare.\n🌍 La FIP presenta su World Padel Report 2026 en Bruselas.\n\nAhora todo el foco, en el Palau Sant Jordi (10-13 dic). ¿Quién gana las Finals? 👇 ¿Y cuál es tu pareja favorita para 2027?",
-    "caption_tiktok": "🎾 El resumen de la semana en el pádel: Coello y Tapia ganan los 4 Majors del año 🏆, Eugenio y Velasco (18 y 22 años) campeonas en Tarragona, Lebrón y Augsburger se llevan 150.000 € y dos Porsche 💶, Triay y Salazar juntas en el último torneo de Ale 💫 y Paquito dice adiós a la selección 👋. ¿Quién gana las Finals de Barcelona? Cuéntanoslo en comentarios 👇",
-    "titulo_tiktok": "Coello y Tapia hacen historia y Paquito deja la selección",
+    "caption_instagram": "🏆 Semana de cierre de temporada en Barcelona: coronación inesperada, despedida de una leyenda y mucho movimiento de parejas.\n\n🔥 Lebrón y Augsburger se proclaman Maestros tras ganar a Tapia y Coello (7-5, 6-7, 7-6) en 2h45. Josemaría y González, campeonas ante Fernández y Calvo (6-4, 6-2).\n👋 Ale Salazar se retira tras 26 temporadas y 59 títulos. Su último partido terminó con la lesión de Gemma Triay.\n🩹 Triay sufre rotura del tendón de Aquiles y pasará por quirófano. Su 2027 está en duda.\n💔 Ari Sánchez y Andrea Ustero no seguirán juntas en 2027.\n🤝 Yanguas y Goñi serán pareja en 2027. Tello y Arce se separan.\n👑 Coello y Tapia cierran el año con 14 títulos y como números 1.\n🔄 Según Libertad Digital, Triay y Brea separarían caminos (sin confirmación oficial).\n🎾 Black Crown presenta su colección de palas 2027: 8 modelos y web nueva.\n\n¿Qué pareja os ha sorprendido más para 2027? Os leemos 👇",
+    "caption_tiktok": "🏆 Lebrón y Augsburger, Maestros en Barcelona tras ganar a Tapia y Coello en un final de tie-break. Josemaría y González, campeonas. 👋 Ale Salazar se retira con 59 títulos. 🩹 Triay se rompe el Aquiles. 💔 Ari Sánchez y Ustero se separan. 🤝 Yanguas y Goñi, pareja en 2027. 🎾 Black Crown presenta sus palas 2027. ¿Con quién jugará Paula Josemaría? Te leemos 👇",
+    "titulo_tiktok": "Lebrón gana las Finals, Salazar se retira y Triay se lesiona",
     "hashtags": [
       "#padel",
-      "#padelespaña",
+      "#pádel",
       "#premierpadel",
+      "#premierpadelfinals",
       "#lunesdepadel",
+      "#lebron",
+      "#augsburger",
+      "#salazar",
+      "#triay",
       "#coello",
       "#tapia",
-      "#fip",
-      "#padelnews",
-      "#bea",
-      "#paula",
-      "#alesalazar",
-      "#paquitonavarro",
-      "#finals",
-      "#padeltok"
+      "#fiptour",
+      "#padelespaña",
+      "#noticiaspadel"
     ],
-    "semana": "30 nov – 6 dic 2026",
-    "desde": "2026-11-30",
-    "hasta": "2026-12-06",
-    "folder": "2026-12-06_20261207-191538",
+    "semana": "7–13 dic 2026",
+    "desde": "2026-12-07",
+    "hasta": "2026-12-13",
+    "folder": "2026-12-13_20261214-070349",
     "images": [
       "slide_01.jpg",
       "slide_02.jpg",
@@ -223,9 +214,6 @@
       "slide_08.jpg",
       "slide_09.jpg",
       "slide_10.jpg"
-    ],
-    "published": [
-      "instagram"
     ]
   }
 }
