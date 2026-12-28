@@ -1,5 +1,5 @@
 {
-  "status": "pending",
+  "status": "published",
   "telegram_offset": 527771939,
   "draft": {
     "titular_portada": "Calendario 2027 y Ginóbili sacuden el pádel",
@@ -182,6 +182,9 @@
       "slide_08.jpg",
       "slide_09.jpg",
       "slide_10.jpg"
+    ],
+    "published": [
+      "instagram"
     ]
   }
 }
