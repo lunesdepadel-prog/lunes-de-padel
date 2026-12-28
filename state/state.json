@@ -1,170 +1,176 @@
 {
-  "status": "published",
+  "status": "pending",
   "telegram_offset": 527771939,
   "draft": {
-    "titular_portada": "Paula y Bea se separan y Triay pasa por quirófano",
+    "titular_portada": "Calendario 2027 y Ginóbili sacuden el pádel",
     "noticias": [
       {
-        "categoria": "Parejas",
-        "titulo": "Bea González y Paula Josemaría se separan para 2027",
-        "resumen": "Las campeonas de las Finals cierran su etapa tras 8 títulos y 14 finales en 2026. Lo confirmaron en redes el 16 de diciembre. El mercado apunta a Paula con Ari Sánchez y a Bea con Ustero, sin confirmar.",
-        "fecha": "2026-12-16",
-        "fuente": "https://www.padelspain.net/padel-profesional/836890/bea-gonzalez-y-paula-josemaria-hacen-oficial-su-separacion-para-2027/",
-        "formato": "texto",
+        "categoria": "Otros",
+        "titulo": "Premier Padel presenta su calendario 2027: 25 torneos",
+        "resumen": "25 torneos en 16 países, con Múnich, Durban y Abu Dabi como novedades. La temporada arrancará en Abu Dabi. Además, Portugal acogerá la primera Intercontinental Cup y Kuwait el Mundial por Parejas.",
+        "fecha": "2026-12-22",
+        "fuente": "https://premierpadel.com/en/news/premier-padel-and-international-padel-federation-accelerate-global-growth-with-landmark-2027-calendar-after-record-breaking-season",
+        "imagen": {
+          "tipo": "ninguna"
+        },
+        "formato": "lista",
+        "entradilla": "25 torneos, 16 países y tres sedes estrenadas en 2027",
+        "grupos": [
+          {
+            "titulo": "Nuevas sedes",
+            "elementos": [
+              "Múnich (Alemania)",
+              "Durban (Sudáfrica)",
+              "Abu Dabi (EAU)"
+            ]
+          },
+          {
+            "titulo": "Citas FIP",
+            "elementos": [
+              "Intercontinental Cup (POR)",
+              "Mundial Parejas (KUW)"
+            ]
+          }
+        ],
+        "recortes": [],
+        "credito": "Foto: premierpadel.com",
+        "fondo": "posts/2026-12-27_20261228-070234/fondos/n01.jpg",
+        "imagen_estado": "foto de fondo"
+      },
+      {
+        "categoria": "Otros",
+        "titulo": "Manu Ginóbili, nuevo promotor del Buenos Aires P1",
+        "resumen": "La leyenda de la NBA y el empresario Gastón Remy serán promotores del Buenos Aires P1 con un acuerdo de varios años desde 2027. El torneo se jugará del 10 al 16 de mayo en el Parque Roca.",
+        "fecha": "2026-12-22",
+        "fuente": "https://www.padelfip.com/2026/12/nba-legend-manu-ginobili-enters-professional-padel-with-multi-year-deal-to-lead-premier-padels-buenos-aires-p1-tournament/",
         "imagen": {
           "tipo": "persona",
           "personas": [
-            "Bea González",
-            "Paula Josemaría"
+            "Manu Ginóbili"
           ]
         },
+        "formato": "texto",
         "recortes": [],
         "credito": "",
         "imagen_estado": "solo texto"
       },
       {
-        "categoria": "Otros",
-        "titulo": "Gemma Triay, operada del Aquiles: se perderá parte de 2027",
-        "resumen": "La número 1 se rompió el tendón de Aquiles en las Finals de Barcelona y pasó por quirófano el 17 de diciembre. Delfi Brea también fue operada del tobillo: ambas apuntan a perderse el arranque de 2027.",
-        "fecha": "2026-12-17",
-        "fuente": "https://www.padeladdict.com/gemma-triay-delfi-brea-numero-uno-lesionadas/",
-        "formato": "texto",
-        "imagen": {
-          "tipo": "persona",
-          "personas": [
-            "Gemma Triay"
-          ]
-        },
-        "recortes": [],
-        "credito": "Foto: padeladdict.com",
-        "fondo": "posts/2026-12-20_20261221-070324/fondos/n02.jpg",
-        "imagen_estado": "foto de fondo"
-      },
-      {
-        "categoria": "Otros",
-        "titulo": "El pádel sigue en la carrera olímpica hacia Brisbane 2032",
-        "resumen": "La FIP aclara que las últimas noticias del programa de Brisbane 2032 no cambian su camino. Depende de que el comité organizador proponga cuatro disciplinas extra; decisión final en la sesión del COI de abril de 2027.",
-        "fecha": "2026-12-18",
-        "fuente": "https://www.padelfip.com/2026/12/padel-and-the-brisbane-2032-olympic-sports-programme/",
-        "formato": "texto",
+        "categoria": "Torneos",
+        "titulo": "Doha cierra el año NextGen con las FIP Promises Asia",
+        "resumen": "Las Continental Finals de Asia en Doha repartieron tres títulos. Waly y Elhamamy ganaron el sub-18 y Alyafei y Lejmi remontaron en el sub-14. El sub-12 fue para los pakistaníes Jawad y Daud Ali (6-0 6-1).",
+        "fecha": "2026-12-21",
+        "fuente": "https://www.padelspain.net/padel-internacional/837043/doha-corona-a-las-parejas-campeonas-de-las-fip-promises-continental-finals-asia/",
         "imagen": {
           "tipo": "ninguna"
         },
+        "formato": "resultado",
+        "entradilla": "Waly, Elhamamy, Alyafei y Lejmi, campeones continentales",
+        "resultados": [
+          {
+            "ronda": "Final sub-18",
+            "ganadores": "Waly / Elhamamy",
+            "perdedores": "Qabazard / Mayouf",
+            "marcador": "6-2 6-4"
+          },
+          {
+            "ronda": "Final sub-14",
+            "ganadores": "Alyafei / Lejmi",
+            "perdedores": "Alhashimi / Nassar",
+            "marcador": "5-7 6-2 10-7"
+          }
+        ],
         "recortes": [],
         "imagen_estado": "solo texto"
       },
       {
-        "categoria": "Retiradas",
-        "titulo": "Jorge Martínez, 'El Profe', deja los banquillos tras 25 años",
-        "resumen": "El técnico de 16 números uno y más de 250 títulos cierra su etapa en el circuito tras el bronce de Galán y Chingotto en las Finals. Seguirá ligado al pádel desde su academia M3.",
-        "fecha": "2026-12-17",
-        "fuente": "https://www.padeladdict.com/retirada-jorge-martinez-entrenador-padel/",
-        "formato": "texto",
+        "categoria": "Parejas",
+        "titulo": "Rubini y Tolito Aguirre, nueva pareja para 2027",
+        "resumen": "Juani Rubini (20 años) y Tolito Aguirre jugarán juntos en 2027, según anunciaron el 21 de diciembre en una publicación conjunta de Instagram. Aguirre volverá al lado del revés para dejar la derecha al zurdo Rubini.",
+        "fecha": "2026-12-21",
+        "fuente": "https://www.padelspain.net/padel-profesional/837003/juani-rubini-y-tolito-aguirre-una-clara-apuesta-por-el-talento-y-el-crecimiento-conjunto/",
         "imagen": {
           "tipo": "ninguna"
         },
+        "formato": "texto",
         "recortes": [],
-        "credito": "Foto: padeladdict.com",
-        "fondo": "posts/2026-12-20_20261221-070324/fondos/n04.jpg",
+        "imagen_estado": "solo texto"
+      },
+      {
+        "categoria": "Otros",
+        "titulo": "La FIP repasa 2026: temporada récord de Premier Padel",
+        "resumen": "La FIP hace balance de un año récord. Lebrón y Augsburger cerraron con el título de las Finals, Chingotto y Galán ganaron cinco de los ocho primeros torneos y Salazar se despidió. Hubo unos 810.000 espectadores.",
+        "fecha": "2026-12-23",
+        "fuente": "https://www.padelfip.com/2026/12/best-of-2026-a-record-breaking-premier-padel-season-agus-and-arturo-dominate-lebron-and-augsburger-turn-the-tide-salazar-says-farewell-and-the-womens-race-goes-down-to-the-wire/",
+        "imagen": {
+          "tipo": "ninguna"
+        },
+        "formato": "texto",
+        "recortes": [],
+        "imagen_estado": "solo texto"
+      },
+      {
+        "categoria": "Parejas",
+        "titulo": "Ari Sánchez ya planifica 2027 con Paula Josemaría en el horizonte",
+        "resumen": "Ari Sánchez conoce ya su calendario de 2027 y, según Marca, volverá a jugar con Paula Josemaría. La unión aún no es oficial. Ustero y Ari anunciaron su separación tras las Finals.",
+        "fecha": "2026-12-25",
+        "fuente": "https://www.diaridetarragona.com/deportes/278816/ari-sanchez-conoce-hoja-ruta-2027.html",
+        "imagen": {
+          "tipo": "ninguna"
+        },
+        "formato": "texto",
+        "recortes": [],
+        "credito": "Foto: diaridetarragona.com",
+        "fondo": "posts/2026-12-27_20261228-070234/fondos/n06.jpg",
         "imagen_estado": "foto de fondo"
       },
       {
-        "categoria": "Ranking",
-        "titulo": "Premier Padel contará 21 torneos para el ranking en 2027",
-        "resumen": "La nota oficial de la FIP del 14 de diciembre cierra 2026 con récord: 17.448 espectadores en un día y más de 56.000 en las Finals de Barcelona. El calendario de 2027 se anunciará próximamente.",
-        "fecha": "2026-12-14",
-        "fuente": "https://puntazospadel.com/noticias/finals-barcelona-56000-espectadores-balance-2026/",
-        "formato": "texto",
+        "categoria": "Otros",
+        "titulo": "José Diestro y Joma ponen fin a su relación",
+        "resumen": "Joma anunció en redes el final de su vinculación con el jugador extremeño tras varios años. Todavía no se sabe qué marca lo acompañará en 2027.",
+        "fecha": "2026-12-24",
+        "fuente": "https://www.padelspain.net/padel-profesional/837064/jose-diestro-y-joma-ponen-fin-a-su-relacion-tras-anos-de-trayectoria-conjunta/",
         "imagen": {
           "tipo": "ninguna"
         },
+        "formato": "texto",
         "recortes": [],
-        "credito": "Foto: puntazospadel.com",
-        "fondo": "posts/2026-12-20_20261221-070324/fondos/n05.jpg",
-        "imagen_estado": "foto de fondo"
+        "imagen_estado": "solo texto"
       },
       {
         "categoria": "Torneos",
-        "titulo": "Arrancan las primeras Finales Continentales FIP Promises",
-        "resumen": "Oeiras (Europa, 18-20 dic) y Doha (Asia, 19-21 dic) cierran la temporada de la NextGen. En sub-18, Bolumar Orti y Ranera Pedrero debutaron con victoria en super tie-break (4-6 6-3 12-10).",
-        "fecha": "2026-12-18",
-        "fuente": "https://www.padelfip.com/2026/12/day1-spectacle-and-surprises-as-the-competition-heats-up-in-oeiras/",
-        "formato": "texto",
+        "titulo": "Arabia Saudí cierra 2026 con el Ranking Masters en Riad",
+        "resumen": "El Ranking Masters, en iN2 by Padel District (Riad), reunió a 424 jugadores y jugadoras en 11 categorías, con 90.000 riales de premios. Fue el último evento del calendario 2026 de la federación saudí.",
+        "fecha": "2026-12-27",
+        "fuente": "https://www.spa.gov.sa/en/N2765613",
         "imagen": {
           "tipo": "ninguna"
         },
+        "formato": "texto",
         "recortes": [],
-        "imagen_estado": "solo texto"
-      },
-      {
-        "categoria": "Material",
-        "titulo": "NOX despide a Lamperti con el Legend Pack de 3.000 unidades",
-        "resumen": "Edición limitada de 499,99 € que reúne dos palas históricas del argentino, retirado del Premier Padel en noviembre, en una caja dorada con accesorios de coleccionista.",
-        "fecha": "2026-12-14",
-        "fuente": "https://www.padeladdict.com/legend-pack-miguel-lamperti-nox/",
-        "formato": "lista",
-        "entradilla": "Solo 3.000 packs en todo el mundo, a 499,99 €",
-        "grupos": [
-          {
-            "titulo": "Qué incluye",
-            "elementos": [
-              "Pala Stinger 2015",
-              "Pala ML10 Pro Cup 2023",
-              "2 dragoneras SmartStrap",
-              "2 mazos de póker",
-              "2 surgrips blanco y negro",
-              "Llavero de coleccionista",
-              "Caja dorada"
-            ]
-          }
-        ],
-        "imagen": {
-          "tipo": "persona",
-          "personas": [
-            "Miguel Lamperti"
-          ]
-        },
-        "recortes": [],
-        "credito": "Foto: padeladdict.com",
-        "fondo": "posts/2026-12-20_20261221-070324/fondos/n07.jpg",
+        "credito": "Foto: spa.gov.sa",
+        "fondo": "posts/2026-12-27_20261228-070234/fondos/n08.jpg",
         "imagen_estado": "foto de fondo"
-      },
-      {
-        "categoria": "Material",
-        "titulo": "Bullpadel y DC: palas de superhéroes para la NextGen",
-        "resumen": "Acuerdo de licencia exclusivo con DC (Warner Bros.): colección limitada de tres palas, con la Indiga Kids – DC Edition, y muñequeras intercambiables. Estará presente en el FIP Promises Tour 2027.",
-        "fecha": "2026-12-16",
-        "fuente": "https://www.padelfip.com/2026/12/batman-and-superman-at-the-fip-promises-tour-2027-yes-and-the-first-clue-comes-from-the-dc-x-bullpadel-agreement/",
-        "formato": "texto",
-        "imagen": {
-          "tipo": "ninguna"
-        },
-        "recortes": [],
-        "imagen_estado": "solo texto"
       }
     ],
-    "caption_instagram": "🎾 Semana de movimientos en el pádel: se rompe una pareja histórica, la número 1 pasa por quirófano y la FIP mira a los Juegos. ¡Repasamos lo que no te puedes perder!\n\n💔 Bea González y Paula Josemaría se separan para 2027 tras 8 títulos y 14 finales. El mercado ya se mueve.\n🩹 Gemma Triay, operada del Aquiles; Delfi Brea también pasó por quirófano. Ambas apuntan a perderse el inicio de 2027.\n🏅 La FIP mantiene vivo el sueño de Brisbane 2032: decisión final del COI en abril de 2027.\n👋 Jorge Martínez, 'El Profe', deja los banquillos tras 25 años, 16 números uno y más de 250 títulos.\n📈 Premier Padel contará 21 torneos para el ranking en 2027, tras un año de récord de público.\n🧒 Arrancan las primeras Finales Continentales FIP Promises en Oeiras y Doha.\n🎁 NOX lanza el Legend Pack de Lamperti: 3.000 unidades a 499,99 €.\n🦸 Bullpadel y DC: palas de Batman y Superman para el FIP Promises Tour 2027.\n\n💬 ¿Con quién ves a Paula Josemaría en 2027? ¡Te leemos en comentarios!",
-    "caption_tiktok": "🎾 Resumen del pádel de la semana: Bea y Paula se separan 💔, Gemma Triay operada del Aquiles 🩹, el pádel sigue en la carrera hacia Brisbane 2032 🏅 y 'El Profe' Jorge Martínez deja los banquillos 👋. Además: 21 torneos puntuarán en 2027, el Legend Pack de Lamperti y las palas DC x Bullpadel. ¿Con quién jugará Paula en 2027? 👇",
-    "titulo_tiktok": "Bea y Paula se separan y Triay, operada | Lunes de Pádel",
+    "caption_instagram": "🎾 Semana de Navidad sin torneos Premier, pero con mucha noticia. Esto pasó en el pádel del 21 al 27 de diciembre 👇\n\n📅 Premier Padel presenta el calendario 2027: 25 torneos en 16 países, con Múnich, Durban y Abu Dabi como novedades.\n🏀 Manu Ginóbili será promotor del Buenos Aires P1 desde 2027 (10-16 de mayo, Parque Roca).\n🌱 FIP Promises Asia en Doha: Waly/Elhamamy (sub-18) y Alyafei/Lejmi (sub-14) se llevan el título.\n🤝 Juani Rubini y Tolito Aguirre jugarán juntos en 2027.\n📊 La FIP repasa un 2026 récord: Lebrón y Augsburger cierran con el título de las Finals y Salazar se despide.\n👀 Ari Sánchez ya planifica 2027 y, según Marca, volverá con Paula Josemaría (sin confirmar oficialmente).\n🧢 José Diestro y Joma terminan su relación.\n🇸🇦 Arabia Saudí cierra su año con el Ranking Masters: 424 jugadores en Riad.\n\n¿Qué fichaje o pareja de 2027 te hace más ilusión? ¿Y qué opinas de Ginóbili en el pádel? Cuéntanoslo en comentarios 👇",
+    "caption_tiktok": "Semana navideña con noticias fuertes 🎾 Calendario Premier Padel 2027: 25 torneos y 3 sedes nuevas. Manu Ginóbili, promotor del Buenos Aires P1. Rubini y Tolito Aguirre, nueva pareja. Ari Sánchez y Paula Josemaría, reencuentro en camino (sin oficializar). Diestro y Joma se separan. ¿Cuál es tu favorita? 👇",
+    "titulo_tiktok": "Ginóbili al pádel y calendario 2027 de Premier Padel",
     "hashtags": [
       "#padel",
-      "#premierpadel",
       "#padelnews",
-      "#fiptour",
-      "#beagonzalez",
-      "#paulajosemaria",
-      "#gemmatriay",
-      "#jorgemartinez",
-      "#lamperti",
-      "#nox",
-      "#bullpadel",
+      "#premierpadel",
       "#padel2027",
-      "#lunesdepadel"
+      "#manuginobili",
+      "#fippadel",
+      "#lunesdepadel",
+      "#padelespaña",
+      "#aripaula",
+      "#padelargentina"
     ],
-    "semana": "14–20 dic 2026",
-    "desde": "2026-12-14",
-    "hasta": "2026-12-20",
-    "folder": "2026-12-20_20261221-070324",
+    "semana": "21–27 dic 2026",
+    "desde": "2026-12-21",
+    "hasta": "2026-12-27",
+    "folder": "2026-12-27_20261228-070234",
     "images": [
       "slide_01.jpg",
       "slide_02.jpg",
@@ -176,9 +182,6 @@
       "slide_08.jpg",
       "slide_09.jpg",
       "slide_10.jpg"
-    ],
-    "published": [
-      "instagram"
     ]
   }
 }
